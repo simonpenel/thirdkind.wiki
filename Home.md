@@ -31,11 +31,12 @@ To check that thirdkind is installed type:
 
 # Input files and output svg files  
 Although Thirdkind is mainly dedicated to recPhyloXML files, it can handle several types of file and format: 
-    • One newick file.
-    • One phyloXML file.
-    • One recPhyloXML file
-    • One file describing a set of recPhyloXML files
-    • Two “nested” recPhyloXML files 
+
+*     One newick file.
+*     One phyloXML file.
+*     One recPhyloXML file
+*     One file describing a set of recPhyloXML files
+*     Two “nested” recPhyloXML files 
 
 ## newick and phyloXML files
 Newick is a parenthesed format used for phylogenetic trees. Thirdkind will handle a tree stored in newick format only if the tree is rooted, and NHX tags will not be considered.  When using a Newick file, the  svg output file will display a single tree. PhyloXML is a xml format dedicated to phylogenetic trees allowing to describe evolution events. The svg output file will display a single tree, with a symbol at each node for each evolution event (a circle for a speciation, a square for a duplication, a cross for a  loss, a diamond for  transfer) and the branch between the 2 nodes involved a transfer will  be spotted lines.  This style is called  “phyloxml svg style” in the paper. (FIG1)
@@ -44,13 +45,13 @@ Newick is a parenthesed format used for phylogenetic trees. Thirdkind will handl
 RecPhyloXML is a xml format inspired from phyloXML dedicated to reconciled phylogenetic trees. A recPhlyloXML file contains at least one  species tree and one reconciled gene tree mapped to (one of) the species tree(s). In recPhyloXML, a clade (i.e. a  node or leaf in the tree) presents several tags, among which a name, a location, a type of event, etc. Each node of the gene tree(s) should present a “location” tag, the value of which should be the same than the value of  the “name” tag of one of the  clades in the species tree(s). It is possible to have multiple gene trees, and multiples species tree in a single file. The svg consists of one ore several reconciled gene trees mapped inside one or several species tree. In this paper the trees which are mapped (here the gene trees) will be  called “path” and the trees on which the path trees are mapped (here the species trees) will be called “pipe”. The svg output file will this  display the specie tree(s) as  “pipe(s)” containing the gene trees as “paths” with symbols at their nodes.  Duplication nodes  are represented as squares, speciation nodes as circle and losses as crosses. Leaves are red squares. The transfers are bezier  spotted lines ending with an arrow. If there is more than 1  gene trees, the path trees will have different colors. We call this style  “recphyloxml svg style” in the paper. (FIG2).
 
 ## multiple recPhyloXML files  (option -m)
-It is possible to enter a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets of reconciliations.
+It is possible to enter a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. Thirdkind is able to handle  more than 10,000 gene families
 
-## dealing with redundnat transfers  (options -t , -T and -J)
-In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  the transfer according to their abundance: only the tranfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer. 
+## dealing with redundant transfers  (options -t , -T and -J)
+In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  the transfer according to their abundance: only the tranfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer. (FIG3) 
 
 ##  dealing with ‘free living’ symbiots  (options -e or -E )
-When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. Thirdkind will draw the free living part of the symbiote path tree outside the pipe host tree. When there are several symbiote histories the -e option will superpose the free-living parts and the option -E will separate them (FIGURE).  
+When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. Thirdkind will draw the free living part of the symbiote path tree outside the pipe host tree. When there are several symbiote histories the -e option will superpose the free-living parts (FIG4) and the option -E will separate them (FIG5).  
 
 ## nested recPhyloXML files (options -g and -u ) 
 It is possible to combine 2 reconciliations as for example a gene/species  reconciliation and a symbiote/host reconcilitaion, in which the symbiote of the second reconciliation is the species of the first one. This is done with the option -g which indicate the gene/species file,  -f  indicating the symbiote/host file. The software will generate several svg files: one “recphyloxml svg style” for each of the two input, a “phyloml svg style” of the reconciled symbiote tree (from -f file), a    “phyloml svg style” of each reconciled gene trees (from -g file), a simple tree of the host, and 3 “mapped” svg files describing the gene/symbiote/host reconciliation. 
