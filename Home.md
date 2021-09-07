@@ -49,6 +49,7 @@ It is possible to enter a list of recPhyloXML files instead a single recPhyloXML
 
 ## dealing with redundant transfers  (options -t , -T and -J)
 In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  the transfer according to their abundance: only the tranfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer. (FIG3) 
+![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/85092de82f31b86cc4a9927b5c39ac7a9194179f/example_wiki/ex_wiki_3.svg)
 
 ##  dealing with ‘free living’ symbiots  (options -e or -E )
 When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. Thirdkind will draw the free living part of the symbiote path tree outside the pipe host tree.
