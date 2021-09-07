@@ -68,17 +68,18 @@ The third “mapped” is a mapping of the genes trees over the host tree throug
 
 ## Other Options and Default Congiguration
 The software has many  options described in the help message. Among them, in addituon of the previously described options, the following are the most useful:
--c configfile: use a configuration file
--d fontsize: set font size for gene trees
--D fontsize: set font size for species trees
--G <n> : (recphyloXML format) display only the gene #n in phyloxml svg style 
--i : display internal gene nodes
--I : display internal species nodes
--l factor : use branch length, multiplied by the given factor in case of newick/phyloxml and by an optimised factor in case of recphyloxml
- -L : display as landscape
- -p : build a phylogram
--P : pipe species tree uniformisation
- -s : drawing species tree only
+
+* -c configfile: use a configuration file
+* -d fontsize: set font size for gene trees
+* -D fontsize: set font size for species trees
+* -G <n> : (recphyloXML format) display only the gene #n in phyloxml svg style 
+* -i : display internal gene nodes
+* -I : display internal species nodes
+* -l factor : use branch length, multiplied by the given factor in case of newick/phyloxml and by an optimised factor in case of recphyloxml
+* -L : display as landscape
+* -p : build a phylogram
+* -P : pipe species tree uniformisation
+* -s : drawing species tree only
 
 It is possible to configure some default features with a configuration file.  
 
