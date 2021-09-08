@@ -66,6 +66,10 @@ The second “mapped” svg file is a modified version of the recphyloxml style 
 
 The third “mapped” is a mapping of the genes trees over the host tree through the symbiote. If a gene node Ga is associated to symbiote S1, and symbiote S1 is associated to host H2, the gene node Ga will be associated to host H2 in the svg. When a gene is transfered between hosts via a symbiote transfer, the transfer start with a yellow diamond and the stippling is different. If there is a gene transfer  across symbiote which is not affected by a transfer of the symbiote across hosts, the transfer is displayed as a classic gene transfer [FIGURE].
 
+
+![Gene-Symbiont Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_gene_symbiote.svg)
+_Gene-Symbiont Reconciliation_
+
 ## Other Options and Default Congiguration
 The software has many  options described in the help message. Among them, in addituon of the previously described options, the following are the most useful:
 
