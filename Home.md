@@ -92,17 +92,13 @@ The software has many  options described in the help message. Among them, in add
 * -c configfile: use a configuration file
 * -d fontsize: set font size for gene trees
 * -D fontsize: set font size for species trees
-* -G <n> : (recphyloXML format) display only the gene #n in phyloxml svg style 
+* -G <n> : (recphyloXML format only) draw only the gene #n in phyloxml svg style 
 * -i : display internal gene nodes
 * -I : display internal species nodes
 * -l factor : use branch length, multiplied by the given factor in case of newick/phyloxml and by an optimised factor in case of recphyloxml
 * -L : display as landscape
 * -p : build a phylogram
-* -P : pipe species tree uniformisation
-* -s : drawing species tree only
+* -P : (recphyloXML format only) pipe species tree uniformisation
+* -s : (recphyloXML format only) drawing only the species tree
 
 It is possible to configure some default features with a configuration file.  
-
-
-Fig. 1. Two output files of 3-kevel reconiliation. On the left the 1st mapped 3-level svg, on the right the 2-level symbiote-host svg.
-Acknowledgements
