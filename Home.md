@@ -1,10 +1,10 @@
 # Introduction 
 
-The history of a species is closely related to the history of  its genes. Connecting  the evolution of a genome to  the evolution of its genes is a  way to describe this relationship.  In this  context, reconciliation of  the genes with the species consists into mapping  the nodes of a gene tree and the associated events (speciation, duplication, loss, tranfer) to the nodes of the species tree. Reconciliation  can as well be used to map the history of a parasite with the history of a host, or to map the history of a protein domain with the history of a sequence.  In the rest of this document, we will talk about gene/species and genes/symbiot/host reconciliations.
+The history of a species is closely related to the history of  its genes. Connecting  the evolution of a genome to  the evolution of its genes is a  way to describe this relationship.  In this  context, reconciliation of  the genes with the species consists into mapping  the nodes of a gene tree and the associated events (speciation, duplication, loss, tranfer) to the nodes of the species tree. Reconciliation  can as well be used to map the history of a parasite with the history of a host, or to map the history of a protein domain with the history of a sequence.  In the rest of this document, we will talk about gene/species and gene/symbiote/host reconciliations.
 
 Reconciliation is a complex task and many programs are dedicated to it. Visualisation of phylogenetic reconciliations are proposed by many programs and interfaces. Recently the XML format  “recPhyloXML”, inspired from the phyloXML format [Duchemin et al., 2018], has been proposed as a standard to describe phylogenetic reconciliations. Until  now few  programs and interfaces (sylvx, treerecs, recphylovisu) are using recPhyloXML format. 
 
-Moreover, there is  no software able to easily combine 2 nested reconciliations. For example ,when  intesred by a symbiote, its genes and its hosts, it would be interesting to describe in a single frame  the reconciliation of the gene history  with the history of the symbiote and  the reconciliation of the symbiote history  with the  history of the hosts.
+Moreover, there is  no software able to easily combine 2 nested reconciliations. For example, when  studying the relations between a symbiote, its genes and its hosts, it would be interesting to describe in a single frame  the reconciliation of the gene history  with the history of the symbiote and  the reconciliation of the symbiote history  with the  history of the hosts.
 
 Here we present Thirdkind a very simple command-line software allowing the user to easily generate graphical output (svg) from one or several recphyloXML files with a large choice of options (as for example orientation, police size, branch length, multiple gene trees, multiples species trees, multiple files, redundant transfers handling,  etc.) and to handle the display of 2 nested reconciliations.
 
@@ -51,7 +51,7 @@ It is possible to enter a list of recPhyloXML files instead a single recPhyloXML
 In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  all the transfers according to their abundance, i.e. the number of times the transfer is present in the gene histories: only the transfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer. (FIG3) 
 ![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/85092de82f31b86cc4a9927b5c39ac7a9194179f/example_wiki/ex_wiki_3.svg)
 
-##  dealing with ‘free living’ symbiots  (options -e or -E )
+##  dealing with ‘free living’ symbiotes  (options -e or -E )
 When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. Thirdkind will draw the free living part of the symbiote path tree outside the pipe host tree.
 ![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/d3eda3c419aaa25dae6f2eb205fc3aca5673f4b8/example_wiki/ex_wiki_4.svg)
 
@@ -66,16 +66,16 @@ The second “mapped” svg file is a modified version of the recphyloxml style 
 
 The third “mapped” is a mapping of the genes trees over the host tree through the symbiote. If a gene node Ga is associated to symbiote S1, and symbiote S1 is associated to host H2, the gene node Ga will be associated to host H2 in the svg. When a gene is transfered between hosts via a symbiote transfer, the transfer start with a yellow diamond and the stippling is different. If there is a gene transfer  across symbiote which is not affected by a transfer of the symbiote across hosts, the transfer is displayed as a classic gene transfer [FIGURE].
 
-_Gene-Symbiont Reconciliation :_
-![Gene-Symbiont Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_gene_symbiote.svg)
+_Gene-Symbiote Reconciliation :_
+![Gene-Symbiote Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_gene_symbiote.svg)
 
 
-_Symbiont-Host Reconciliation :_
-![Symbiont-Host Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_host.svg)
+_Symbiote-Host Reconciliation :_
+![Symbiote-Host Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_host.svg)
 
-_Reconcilied Symbiont simple view :_
+_Reconcilied Symbiote simple view :_
 
-![Reconcilied Symbiont simple view](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_simple.svg)
+![Reconcilied Symbiote simple view](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_simple.svg)
 
 _Mapped 1 :_
 ![Mapped 1](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_1.svg)
