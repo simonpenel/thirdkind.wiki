@@ -56,6 +56,8 @@ It is possible to enter a list of recPhyloXML files instead a single recPhyloXML
 ## dealing with redundant transfers  (options -t , -T and -J)
 In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  all the transfers according to their abundance, i.e. the number of times the transfer is present in the gene histories: only the transfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer.
 
+`thirdkind -f recphylo_examples/testfiles -m -t 5  -J -b`
+
 _Transfer redundancy:_
 ![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/85092de82f31b86cc4a9927b5c39ac7a9194179f/example_wiki/ex_wiki_3.svg)
 
