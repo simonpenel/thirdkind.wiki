@@ -25,7 +25,7 @@ Once Cargo is installed just open a new terminal and type:
 
 >cargo install thirdkind
 
-To check that _thirdkind_ is installed type:
+To check that _Thirdkind_ is installed type:
 
 >thirdkind
 
