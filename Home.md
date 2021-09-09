@@ -119,3 +119,18 @@ The software has many  options described in the help message. Among them, in add
 * -s : (recphyloXML format only) drawing only the species tree
 
 It is possible to configure some default features with a configuration file.  
+
+`thirdkind -f recphylo_examples/FAM000600_reconciliated_big.recphylo -c my_config.txt -b`
+
+Contents of the configuration file my_config.txt :
+
+`species_color:pink`
+`species_opacity:0.9`
+`single_gene_color:blue`
+`gene_opacity:0.9`
+`species_police_color:orange`
+`species_police_size:12`
+`gene_police_size:10`
+`bezier:1`
+
+
