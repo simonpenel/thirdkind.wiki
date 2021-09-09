@@ -64,6 +64,8 @@ _Transfer redundancy:_
 ##  dealing with ‘free living’ symbiotes  (options -e or -E )
 When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. _Thirdkind_ will draw the free living part of the symbiote path tree outside the pipe host tree.
 
+`thirdkind -f example_wiki/free_living_reconciliated.recphylo -e -b`
+
 _Free living organisms:_
 ![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/d3eda3c419aaa25dae6f2eb205fc3aca5673f4b8/example_wiki/ex_wiki_4.svg)
 
