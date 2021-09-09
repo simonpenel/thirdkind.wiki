@@ -12,11 +12,11 @@ Here we present _Thirdkind_ a very simple command-line software allowing the use
 Were are using recphyloXML a format which has been recently proposed to describe reconciliation between a gene (or a symbiote or a domain)  and a species (or a host or a sequence). _Thirdkind_ is written in Rust and is thus very easy to install.  _Thirdkind_ use a Rust API we developed to handle phylogenetic trees. This API may be used to write Rust codes dedicated to read  newick, phyloXML and recPhyloXML files, to build, modify and to display  phylogenetic trees.
 
 # Results
-The software Thirdkind is available here https://crates.io/crates/thirdkind
+The software _Thirdkind_ is available here https://crates.io/crates/thirdkind
 and the code source is here: https://github.com/simonpenel/thirdkind.
 
 # Installation 
-To install Thirdkind, you need to install cargo. For Linux and MacOS sytems type:
+To install _Thirdkind_, you need to install cargo. For Linux and MacOS sytems type:
 
 >curl https://sh.rustup.rs -sSf | sh
 
@@ -25,12 +25,12 @@ Once Cargo is installed just open a new terminal and type:
 
 >cargo install thirdkind
 
-To check that thirdkind is installed type:
+To check that _thirdkind_ is installed type:
 
 >thirdkind
 
 # Input files and output svg files  
-Although Thirdkind is mainly dedicated to recPhyloXML files, it can handle several types of file and format: 
+Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle several types of file and format: 
 
 *     One newick file.
 *     One phyloXML file.
@@ -39,7 +39,7 @@ Although Thirdkind is mainly dedicated to recPhyloXML files, it can handle sever
 *     Two “nested” recPhyloXML files 
 
 ## newick and phyloXML files
-Newick is a parenthesed format used for phylogenetic trees. Thirdkind will handle a tree stored in newick format only if the tree is rooted, and NHX tags will not be considered.  When using a Newick file, the  svg output file will display a single tree. PhyloXML is a xml format dedicated to phylogenetic trees allowing to describe evolution events. The svg output file will display a single tree, with a symbol at each node for each evolution event (a circle for a speciation, a square for a duplication, a cross for a  loss, a diamond for  transfer) and the branch between the 2 nodes involved a transfer will  be spotted lines.  This style is called  “phyloxml svg style” in the paper. 
+Newick is a parenthesed format used for phylogenetic trees. _Thirdkind_ will handle a tree stored in newick format only if the tree is rooted, and NHX tags will not be considered.  When using a Newick file, the  svg output file will display a single tree. PhyloXML is a xml format dedicated to phylogenetic trees allowing to describe evolution events. The svg output file will display a single tree, with a symbol at each node for each evolution event (a circle for a speciation, a square for a duplication, a cross for a  loss, a diamond for  transfer) and the branch between the 2 nodes involved a transfer will  be spotted lines.  This style is called  “phyloxml svg style” in the paper. 
 
 _phyloxml svg style:_
 ![Figure 1](https://raw.githubusercontent.com/simonpenel/thirdkind/211ddfad7ed4be769e5ebbb6ccbf7011c8b46657/example_wiki/ex_wiki_1.svg)
@@ -51,7 +51,7 @@ _recphyloxml svg style:_
 ![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/211ddfad7ed4be769e5ebbb6ccbf7011c8b46657/example_wiki/ex_wiki_2.svg)
 
 ## multiple recPhyloXML files  (option -m)
-It is possible to enter a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. Thirdkind is able to handle  more than 10,000 gene families
+It is possible to enter a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. _Thirdkind_ is able to handle  more than 10,000 gene families
 
 ## dealing with redundant transfers  (options -t , -T and -J)
 In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  all the transfers according to their abundance, i.e. the number of times the transfer is present in the gene histories: only the transfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer.
@@ -60,7 +60,7 @@ _Transfer redundancy:_
 ![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/85092de82f31b86cc4a9927b5c39ac7a9194179f/example_wiki/ex_wiki_3.svg)
 
 ##  dealing with ‘free living’ symbiotes  (options -e or -E )
-When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. Thirdkind will draw the free living part of the symbiote path tree outside the pipe host tree.
+When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. _Thirdkind_ will draw the free living part of the symbiote path tree outside the pipe host tree.
 
 _Free living organisms:_
 ![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/d3eda3c419aaa25dae6f2eb205fc3aca5673f4b8/example_wiki/ex_wiki_4.svg)
