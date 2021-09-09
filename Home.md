@@ -124,13 +124,13 @@ It is possible to configure some default features with a configuration file.
 
 Contents of the configuration file my_config.txt :
 
-`species_color:pink`
-`species_opacity:0.9`
-`single_gene_color:blue`
-`gene_opacity:0.9`
-`species_police_color:orange`
-`species_police_size:12`
-`gene_police_size:10`
-`bezier:1`
+* species_color:pink
+* species_opacity:0.9
+* single_gene_color:blue
+* gene_opacity:0.9
+* species_police_color:orange
+* species_police_size:12
+* gene_police_size:10
+* bezier:1
 
 
