@@ -39,20 +39,30 @@ Although Thirdkind is mainly dedicated to recPhyloXML files, it can handle sever
 *     Two “nested” recPhyloXML files 
 
 ## newick and phyloXML files
-Newick is a parenthesed format used for phylogenetic trees. Thirdkind will handle a tree stored in newick format only if the tree is rooted, and NHX tags will not be considered.  When using a Newick file, the  svg output file will display a single tree. PhyloXML is a xml format dedicated to phylogenetic trees allowing to describe evolution events. The svg output file will display a single tree, with a symbol at each node for each evolution event (a circle for a speciation, a square for a duplication, a cross for a  loss, a diamond for  transfer) and the branch between the 2 nodes involved a transfer will  be spotted lines.  This style is called  “phyloxml svg style” in the paper. ![Figure 1](https://raw.githubusercontent.com/simonpenel/thirdkind/211ddfad7ed4be769e5ebbb6ccbf7011c8b46657/example_wiki/ex_wiki_1.svg)
+Newick is a parenthesed format used for phylogenetic trees. Thirdkind will handle a tree stored in newick format only if the tree is rooted, and NHX tags will not be considered.  When using a Newick file, the  svg output file will display a single tree. PhyloXML is a xml format dedicated to phylogenetic trees allowing to describe evolution events. The svg output file will display a single tree, with a symbol at each node for each evolution event (a circle for a speciation, a square for a duplication, a cross for a  loss, a diamond for  transfer) and the branch between the 2 nodes involved a transfer will  be spotted lines.  This style is called  “phyloxml svg style” in the paper. 
+
+_phyloxml svg style:_
+![Figure 1](https://raw.githubusercontent.com/simonpenel/thirdkind/211ddfad7ed4be769e5ebbb6ccbf7011c8b46657/example_wiki/ex_wiki_1.svg)
 
 ## recPhyloXML files
-RecPhyloXML is a xml format inspired from phyloXML dedicated to reconciled phylogenetic trees. A recPhlyloXML file contains at least one  species tree and one reconciled gene tree mapped to (one of) the species tree(s). In recPhyloXML, a clade (i.e. a  node or leaf in the tree) presents several tags, among which a name, a location, a type of event, etc. Each node of the gene tree(s) should present a “location” tag, the value of which should be the same than the value of  the “name” tag of one of the  clades in the species tree(s). It is possible to have multiple gene trees, and multiples species tree in a single file. The svg consists of one ore several reconciled gene trees mapped inside one or several species tree. In this paper the trees which are mapped (here the gene trees) will be  called “path” and the trees on which the path trees are mapped (here the species trees) will be called “pipe”. The svg output file will this  display the specie tree(s) as  “pipe(s)” containing the gene trees as “paths” with symbols at their nodes.  Duplication nodes  are represented as squares, speciation nodes as circle and losses as crosses. Leaves are red squares. The transfers are bezier  spotted lines ending with an arrow. If there is more than 1  gene trees, the path trees will have different colors. We call this style  “recphyloxml svg style” in the paper. ![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/211ddfad7ed4be769e5ebbb6ccbf7011c8b46657/example_wiki/ex_wiki_2.svg)
+RecPhyloXML is a xml format inspired from phyloXML dedicated to reconciled phylogenetic trees. A recPhlyloXML file contains at least one  species tree and one reconciled gene tree mapped to (one of) the species tree(s). In recPhyloXML, a clade (i.e. a  node or leaf in the tree) presents several tags, among which a name, a location, a type of event, etc. Each node of the gene tree(s) should present a “location” tag, the value of which should be the same than the value of  the “name” tag of one of the  clades in the species tree(s). It is possible to have multiple gene trees, and multiples species tree in a single file. The svg consists of one ore several reconciled gene trees mapped inside one or several species tree. In this paper the trees which are mapped (here the gene trees) will be  called “path” and the trees on which the path trees are mapped (here the species trees) will be called “pipe”. The svg output file will this  display the specie tree(s) as  “pipe(s)” containing the gene trees as “paths” with symbols at their nodes.  Duplication nodes  are represented as squares, speciation nodes as circle and losses as crosses. Leaves are red squares. The transfers are bezier  spotted lines ending with an arrow. If there is more than 1  gene trees, the path trees will have different colors. We call this style  “recphyloxml svg style” in the paper. 
+
+_recphyloxml svg style:_
+![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/211ddfad7ed4be769e5ebbb6ccbf7011c8b46657/example_wiki/ex_wiki_2.svg)
 
 ## multiple recPhyloXML files  (option -m)
 It is possible to enter a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. Thirdkind is able to handle  more than 10,000 gene families
 
 ## dealing with redundant transfers  (options -t , -T and -J)
-In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  all the transfers according to their abundance, i.e. the number of times the transfer is present in the gene histories: only the transfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer. (FIG3) 
+In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  all the transfers according to their abundance, i.e. the number of times the transfer is present in the gene histories: only the transfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer.
+
+_Transfer redundancy:_
 ![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/85092de82f31b86cc4a9927b5c39ac7a9194179f/example_wiki/ex_wiki_3.svg)
 
 ##  dealing with ‘free living’ symbiotes  (options -e or -E )
 When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. Thirdkind will draw the free living part of the symbiote path tree outside the pipe host tree.
+
+_Free living organisms:_
 ![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/d3eda3c419aaa25dae6f2eb205fc3aca5673f4b8/example_wiki/ex_wiki_4.svg)
 
 When there are several symbiote histories the -e option will superpose the free-living parts  and the option -E will separate them.  
@@ -64,26 +74,29 @@ The first “mapped” svg file is modified version of the recphyloxml style svg
 
 The second “mapped” svg file is a modified version of the recphyloxml style svg of the symbiote/host  reconciliation in which gene transfers are mapped to the host nodes and displayed in red. For example if there is a gene transfer between the symbiote “a” present in host “H1” and the symbiote “b”  present in host “H2” you will get a red bezier path between node “H1” and “H2” in the pipe host tree [FIGURE].
 
-The third “mapped” is a mapping of the genes trees over the host tree through the symbiote. If a gene node Ga is associated to symbiote S1, and symbiote S1 is associated to host H2, the gene node Ga will be associated to host H2 in the svg. When a gene is transfered between hosts via a symbiote transfer, the transfer start with a yellow diamond and the stippling is different. If there is a gene transfer  across symbiote which is not affected by a transfer of the symbiote across hosts, the transfer is displayed as a classic gene transfer [FIGURE].
+The third “mapped” is a mapping of the genes trees over the host tree through the symbiote. If a gene node Ga is associated to symbiote S1, and symbiote S1 is associated to host H2, the gene node Ga will be associated to host H2 in the svg. When a gene is transfered between hosts via a symbiote transfer, the transfer start with a yellow diamond and the stippling is different. If there is a gene transfer  across symbiote which is not affected by a transfer of the symbiote across hosts, the transfer is displayed as a classic gene transfer.
 
-_Gene-Symbiote Reconciliation :_
+
+`thirdkind -f  example_wiki/thirdlevel/hote_parasite_page2.recphylo -g example_wiki/thirdlevel/gene_parasite_page2.recphylo   -b`
+
+_Gene-Symbiote Reconciliation:_
 ![Gene-Symbiote Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_gene_symbiote.svg)
 
 
-_Symbiote-Host Reconciliation :_
+_Symbiote-Host Reconciliation:_
 ![Symbiote-Host Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_host.svg)
 
-_Reconcilied Symbiote simple view :_
+_Reconcilied Symbiote in phyloxml svg style:_
 
 ![Reconcilied Symbiote simple view](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_simple.svg)
 
-_Mapped 1 :_
+_Mapped 1:_
 ![Mapped 1](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_1.svg)
 
-_Mapped 2 :_
+_Mapped 2:_
 ![Mapped 2](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_2.svg)
 
-_Mapped 3 :_
+_Mapped 3:_
 ![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_3.svg)
 
 ## Other Options and Default Congiguration
