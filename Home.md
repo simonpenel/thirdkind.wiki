@@ -74,18 +74,16 @@ When there are several symbiote histories the -e option will superpose the free-
 ## nested recPhyloXML files (options -g and -u ) 
 It is possible to combine 2 reconciliations as for example a gene/species  reconciliation and a symbiote/host reconcilitaion, in which the symbiote of the second reconciliation is the species of the first one. This is done with the option -g which indicate the gene/species file,  -f  indicating the symbiote/host file. The software will generate several svg files: one “recphyloxml svg style” for each of the two input, a “phyloml svg style” of the reconciled symbiote tree (from -f file), a    “phyloml svg style” of each reconciled gene trees (from -g file), a simple tree of the host, and 3 “mapped” svg files describing the gene/symbiote/host reconciliation. 
 
-The first “mapped” svg file is modified version of the recphyloxml style svg of the gene/symbiote reconiciliation: the  pipe tree of the symbiote presents features describing its reconciliation with the host: a big square  for a duplication node, an additional pipe branch colored in black for a loss and the the pipe segments between the start and end of a transfer are colored in green [FIGURE] .
+The first “mapped” svg file is modified version of the recphyloxml style svg of the gene/symbiote reconiciliation: the  pipe tree of the symbiote presents features describing its reconciliation with the host: a big square  for a duplication node, an additional pipe branch colored in black for a loss and the the pipe segments between the start and end of a transfer are colored in green.
 
-The second “mapped” svg file is a modified version of the recphyloxml style svg of the symbiote/host  reconciliation in which gene transfers are mapped to the host nodes and displayed in red. For example if there is a gene transfer between the symbiote “a” present in host “H1” and the symbiote “b”  present in host “H2” you will get a red bezier path between node “H1” and “H2” in the pipe host tree [FIGURE].
+The second “mapped” svg file is a modified version of the recphyloxml style svg of the symbiote/host  reconciliation in which gene transfers are mapped to the host nodes and displayed in red. For example if there is a gene transfer between the symbiote “a” present in host “H1” and the symbiote “b”  present in host “H2” you will get a red bezier path between node “H1” and “H2” in the pipe host tree.
 
 The third “mapped” is a mapping of the genes trees over the host tree through the symbiote. If a gene node Ga is associated to symbiote S1, and symbiote S1 is associated to host H2, the gene node Ga will be associated to host H2 in the svg. When a gene is transfered between hosts via a symbiote transfer, the transfer start with a yellow diamond and the stippling is different. If there is a gene transfer  across symbiote which is not affected by a transfer of the symbiote across hosts, the transfer is displayed as a classic gene transfer.
-
 
 `thirdkind -f  example_wiki/thirdlevel/hote_parasite_page2.recphylo -g example_wiki/thirdlevel/gene_parasite_page2.recphylo   -b`
 
 _Gene-Symbiote Reconciliation:_
 ![Gene-Symbiote Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_gene_symbiote.svg)
-
 
 _Symbiote-Host Reconciliation:_
 ![Symbiote-Host Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_host.svg)
