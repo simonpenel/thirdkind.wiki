@@ -82,6 +82,8 @@ The third “mapped” is a mapping of the genes trees over the host tree throug
 
 `thirdkind -f  example_wiki/thirdlevel/hote_parasite_page2.recphylo -g example_wiki/thirdlevel/gene_parasite_page2.recphylo   -b`
 
+(Origin of data : https://doi.org/10.1038/s41396-019-0533-6)
+
 _Gene-Symbiote Reconciliation:_
 ![Gene-Symbiote Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_gene_symbiote.svg)
 
