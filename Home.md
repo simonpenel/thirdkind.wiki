@@ -59,10 +59,18 @@ It is possible to enter a list of recPhyloXML files instead a single recPhyloXML
 ## dealing with redundant transfers  (options -t , -T and -J)
 In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  all the transfers according to their abundance, i.e. the number of times the transfer is present in the gene histories: only the transfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer.
 
-`thirdkind -f recphylo_examples/testfiles -m -t 5  -J -b`
+`thirdkind  -f paramecium_data/liste.txt -t 1 -m -b`
 
-_Transfer redundancy:_
-![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/85092de82f31b86cc4a9927b5c39ac7a9194179f/example_wiki/ex_wiki_3.svg)
+_Transfer redundancy in 1000 gene histories:_
+![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/f07fc6cf2e502aec0e822943c0d2e77d37e8927b/output_examples/thirdkind_multi_1.svg)
+
+`thirdkind  -f paramecium_data/liste.txt -t 25 -m -b -J`
+
+_Transfer redundancy in 1000 gene histories, display only transfers with an abundance higher than 25:_
+![Figure 4]https://raw.githubusercontent.com/simonpenel/thirdkind/f07fc6cf2e502aec0e822943c0d2e77d37e8927b/output_examples/thirdkind_multi_2.svg)
+
+
+
 
 ##  dealing with ‘free living’ symbiotes  (options -e or -E )
 When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. _Thirdkind_ will draw the free living part of the symbiote path tree outside the pipe host tree.
@@ -70,7 +78,7 @@ When reconciliating a symbiote with its  host, it may happened that a part of th
 `thirdkind -f example_wiki/free_living_reconciliated.recphylo -e -b`
 
 _Free living organisms:_
-![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/d3eda3c419aaa25dae6f2eb205fc3aca5673f4b8/example_wiki/ex_wiki_4.svg)
+![Figure 5](https://raw.githubusercontent.com/simonpenel/thirdkind/d3eda3c419aaa25dae6f2eb205fc3aca5673f4b8/example_wiki/ex_wiki_4.svg)
 
 When there are several symbiote histories the -e option will superpose the free-living parts  and the option -E will separate them.  
 
