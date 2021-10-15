@@ -67,7 +67,7 @@ _Transfer redundancy in 1000 gene histories:_
 `thirdkind  -f paramecium_data/liste.txt -t 25 -m -b -J`
 
 _Transfer redundancy in 1000 gene histories, display only transfers with an abundance higher than 25:_
-![Figure 4]https://raw.githubusercontent.com/simonpenel/thirdkind/f07fc6cf2e502aec0e822943c0d2e77d37e8927b/output_examples/thirdkind_multi_2.svg)
+![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/f07fc6cf2e502aec0e822943c0d2e77d37e8927b/output_examples/thirdkind_multi_2.svg)
 
 
 
