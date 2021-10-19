@@ -3,7 +3,7 @@
 
 The history of a species is closely related to the history of  its genes. Connecting  the evolution of a genome to  the evolution of its genes is a  way to describe this relationship.  In this  context, reconciliation of  the genes with the species consists into mapping  the nodes of a gene tree and the associated events (speciation, duplication, loss, tranfer) to the nodes of the species tree. Reconciliation  can as well be used to map the history of a parasite with the history of a host, or to map the history of a protein domain with the history of a sequence.  In the rest of this document, we will talk about gene/species and gene/symbiote/host reconciliations.
 
-Reconciliation is a complex task and many programs are dedicated to it. Visualisation of phylogenetic reconciliations are proposed by many programs and interfaces. Recently the XML format [recPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/), inspired from the [phyloXML](http://www.phyloxml.org/) format, has been proposed as a standard to describe phylogenetic reconciliations. Until  now few  programs and interfaces ([sylvx](http://www.sylvx.org/), [Treerecs](https://project.inria.fr/treerecs/), [recphylovisu](http://phylariane.univ-lyon1.fr/recphyloxml/recphylovisu)) are using recPhyloXML format. 
+Reconciliation is a complex task and many programs are dedicated to it. Visualisation of phylogenetic reconciliations are proposed by many programs and interfaces. Recently the XML format [recPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/), inspired from the [phyloXML](http://www.phyloxml.org/) format, has been proposed as a standard to describe phylogenetic reconciliations. Until  now few  programs and interfaces ([sylvx](http://www.sylvx.org/), [Treerecs](https://project.inria.fr/treerecs/), [recphylovisu](http://phylariane.univ-lyon1.fr/recphyloxml/recphylovisu)) are using recPhyloXML format as input. 
 
 Moreover, there is  no software able to easily combine 2 nested reconciliations. For example, when  studying the relations between a symbiote, its genes and its hosts, it would be interesting to describe in a single frame  the reconciliation of the gene history  with the history of the symbiote and  the reconciliation of the symbiote history  with the  history of the hosts.
 
@@ -40,6 +40,13 @@ Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle sev
 *     One recPhyloXML file
 *     One file describing a set of recPhyloXML files
 *     Two “nested” recPhyloXML files 
+
+## Converting files into recPhyloXML format
+
+The XML format “recPhyloXML” has been proposed as a
+standard to describe phylogenetic reconciliations and is now produced directly or via translation scripts by a majority of reconciliation software. Translation scripts are available here: [https://github.com/WandrilleD/recPhyloXML](https://github.com/WandrilleD/recPhyloXML)
+
+ 
 
 ## newick and phyloXML files
 Newick is a parenthesed format used for phylogenetic trees. _Thirdkind_ will handle a tree stored in newick format only if the tree is rooted, and NHX tags will not be considered.  When using a Newick file, the  svg output file will display a single tree. PhyloXML is a xml format dedicated to phylogenetic trees allowing to describe evolution events. The svg output file will display a single tree, with a symbol at each node for each evolution event (a circle for a speciation, a square for a duplication, a cross for a  loss, a diamond for  transfer) and the branch between the 2 nodes involved a transfer will  be spotted lines.  This style will be called “phyloxml svg style” in the following paragraphs. 
