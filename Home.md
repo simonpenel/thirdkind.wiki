@@ -1,11 +1,27 @@
 ![logo](https://raw.githubusercontent.com/simonpenel/thirdkind/master/thirdkind_logo.png)
 # Introduction 
 
-The history of a species is closely related to the history of  its genes. Connecting  the evolution of a genome to  the evolution of its genes is a  way to describe this relationship.  In this  context, reconciliation of  the genes with the species consists into mapping  the nodes of a gene tree and the associated events (speciation, duplication, loss, tranfer) to the nodes of the species tree. Reconciliation  can as well be used to map the history of a parasite with the history of a host, or to map the history of a protein domain with the history of a sequence.  In the rest of this document, we will talk about gene/species and gene/symbiote/host reconciliations.
+The history of a species is closely related to the history of  its genes. Connecting  the evolution of a genome to  the evolution of its genes is a  way to describe this relationship.  In this  context, reconciliation of  the genes with the species consists into mapping  the nodes of a gene tree and the associated events (speciation, duplication, loss, tranfer) to the nodes of the species tree. Reconciliation  can as well be used to map the history of a parasite with the history of a host, or to map the history of a protein domain with the history of a sequence.  
 
-Reconciliation is a complex task and many programs are dedicated to it. Visualisation of phylogenetic reconciliations are proposed by many programs and interfaces. Recently the XML format [recPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/), inspired from the [phyloXML](http://www.phyloxml.org/) format, has been proposed as a standard to describe phylogenetic reconciliations. Until  now few  programs and interfaces ([sylvx](http://www.sylvx.org/), [Treerecs](https://project.inria.fr/treerecs/), [recphylovisu](http://phylariane.univ-lyon1.fr/recphyloxml/recphylovisu)) are using recPhyloXML format as input. 
+In the remaining of this document, we will adopt gene/species (for
+two levels) and genes/symbiont/host (for three levels) as a vocabulary,
+keeping in mind that all what we present is generic reconciliations
 
-Moreover, there is  no software able to easily combine 2 nested reconciliations. For example, when  studying the relations between a symbiote, its genes and its hosts, it would be interesting to describe in a single frame  the reconciliation of the gene history  with the history of the symbiote and  the reconciliation of the symbiote history  with the  history of the hosts.
+Reconciliation is a complex task and many programs are dedicated to it. Visualisation of phylogenetic reconciliations are proposed by many programs and interfaces. Recently the XML format [recPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/), inspired from the [phyloXML](http://www.phyloxml.org/) format, has been proposed as a standard to describe phylogenetic reconciliations. 
+
+Visualisation of phylogenetic reconciliations are
+proposed by various programs and interfaces as NOTUNG (Chen et al.,
+2000), SylvX (Chevenet et al., 2016), Treerecs (Comte et al., 2020), Jane
+(Conow et al., 2010), eMPRess (Santichaivekin et al., 2021) and Capybara
+(Wang et al., 2020). However at the exception of SylvX, they are integrated
+in a specific reconciliation software and cannot visualise reconciliations
+produced by others. None of these software is handling recPhyloXML
+input files and none of them is generic to any kind of reconciliation.
+ Eventually there
+is no software able to easily combine 2 nested reconciliations i.e. to
+get in a single representation the gene/symbiont reconciliation and the
+symbiont/host reconciliation.
+
 
 Here we present _Thirdkind_ a very simple command-line software allowing the user to easily generate graphical output (svg) from one or several recphyloXML files with a large choice of options (as for example orientation, police size, branch length, multiple gene trees, multiples species trees, multiple files, redundant transfers handling,  etc.) and to handle the display of 2 nested reconciliations.
 
