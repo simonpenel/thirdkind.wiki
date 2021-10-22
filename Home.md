@@ -114,6 +114,14 @@ The second “mapped” svg file is a modified version of the recphyloxml style 
 
 The third “mapped” is a mapping of the genes trees over the host tree through the symbiote. If a gene node Ga is associated to symbiote S1, and symbiote S1 is associated to host H2, the gene node Ga will be associated to host H2 in the svg. When a gene is transfered between hosts via a symbiote transfer, the transfer start with a yellow diamond and the stippling is different. If there is a gene transfer  across symbiote which is not affected by a transfer of the symbiote across hosts, the transfer is displayed as a classic gene transfer.
 
+
+Simple example : ![Fiugure3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/thirdlevel/figure3_suppl.png)
+
+
+
+Real example:
+
+
 `thirdkind -f  example_wiki/thirdlevel/hote_parasite_page2.recphylo -g example_wiki/thirdlevel/gene_parasite_page2.recphylo   -b`
 
 (Origin of data : https://doi.org/10.1038/s41396-019-0533-6)
