@@ -57,12 +57,7 @@ Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle sev
 *     One file describing a set of recPhyloXML files
 *     Two “nested” recPhyloXML files 
 
-## Converting files into recPhyloXML format
 
-The XML format “recPhyloXML” has been proposed as a
-standard to describe phylogenetic reconciliations and is now produced directly or via translation scripts by a majority of reconciliation software. Translation scripts are available here: [https://github.com/WandrilleD/recPhyloXML](https://github.com/WandrilleD/recPhyloXML)
-
- 
 
 ## newick and phyloXML files
 Newick is a parenthesed format used for phylogenetic trees. _Thirdkind_ will handle a tree stored in newick format only if the tree is rooted, and NHX tags will not be considered.  When using a Newick file, the  svg output file will display a single tree. PhyloXML is a xml format dedicated to phylogenetic trees allowing to describe evolution events. The svg output file will display a single tree, with a symbol at each node for each evolution event (a circle for a speciation, a square for a duplication, a cross for a  loss, a diamond for  transfer) and the branch between the 2 nodes involved a transfer will  be spotted lines.  This style will be called “phyloxml svg style” in the following paragraphs. 
@@ -166,4 +161,8 @@ It is possible to configure some default features with a configuration file.
 
 Contents of the default configuration file: [config_default.txt](https://github.com/simonpenel/thirdkind/blob/master/config_default.txt)
 
+## Converting files into recPhyloXML format
+
+The XML format “recPhyloXML” has been proposed as a
+standard to describe phylogenetic reconciliations and is now produced directly or via translation scripts by a majority of reconciliation software. Translation scripts are available here: [https://github.com/WandrilleD/recPhyloXML](https://github.com/WandrilleD/recPhyloXML)
 
