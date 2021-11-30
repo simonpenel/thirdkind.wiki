@@ -129,7 +129,7 @@ Simple example : ![Fiugure3](https://raw.githubusercontent.com/simonpenel/thirdk
 
 
 
-Real example:
+**Real example:**
 
 
 `thirdkind -f  example_wiki/thirdlevel/hote_parasite_page2.recphylo -g example_wiki/thirdlevel/gene_parasite_page2.recphylo   -b`
@@ -154,6 +154,23 @@ _Mapped 2:_
 
 _Mapped 3:_
 ![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_3.svg)
+
+
+**Another real example: multiple symbiotes**
+
+`thirdkind -f example_wiki/multi_symbiotes/rechp_dtl.recphyloxml  -g example_wiki/multi_symbiotes/recgs_mult_host_dtl.recphyloxml  -b`
+
+
+_Mapped 1:_
+
+![Mapped 1](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/multi_symbiotes/mapped1_multi_symbiots.png)
+
+_Mapped 2:_
+
+![Mapped 2](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/multi_symbiotes/mapped2_multi_symbiotes.png)
+
+_Mapped 3:_
+![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/multi_symbiotes/mapped3_multi_symbiotes.png)
 
 ## Other Options and Default Congiguration
 The software has many  options described in the help message. Among them, in addituon of the previously described options, the following are the most useful:
