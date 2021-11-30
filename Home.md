@@ -58,7 +58,9 @@ Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle sev
 *     One file describing a set of recPhyloXML files
 *     Two “nested” recPhyloXML files 
 
-
+## Examples
+All the examples given in the following chapters are available here : [wiki examples](https://github.com/simonpenel/thirdkind/tree/master/example_wiki), 
+[recphyloxml examples](https://github.com/simonpenel/thirdkind/tree/master/recphylo_examples), [paramecium generax examples](https://github.com/simonpenel/thirdkind/tree/master/paramecium_data), [phyloxml examples](https://github.com/simonpenel/thirdkind/tree/master/xml_examples) and [newick examples](https://github.com/simonpenel/thirdkind/tree/master/newick_examples) or in the thirdkind directory if you have cloned/downloaded the repository (https://github.com/simonpenel/thirdkind).
 
 ## newick and phyloXML files
 Newick is a parenthesed format used for phylogenetic trees. _Thirdkind_ will handle a tree stored in newick format only if the tree is rooted, and NHX tags will not be considered.  When using a Newick file, the  svg output file will display a single tree. PhyloXML is a xml format dedicated to phylogenetic trees allowing to describe evolution events. The svg output file will display a single tree, with a symbol at each node for each evolution event (a circle for a speciation, a square for a duplication, a cross for a  loss, a diamond for  transfer) and the branch between the 2 nodes involved a transfer will  be spotted lines.  This style will be called “phyloxml svg style” in the following paragraphs. 
