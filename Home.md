@@ -7,20 +7,28 @@ In the remaining of this document, we will adopt gene/species (for
 two levels) and genes/symbiont/host (for three levels) as a vocabulary,
 keeping in mind that all what we present is generic reconciliations
 
-Reconciliation is a complex task and many programs are dedicated to it. Visualisation of phylogenetic reconciliations are proposed by many programs and interfaces. Recently the XML format [recPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/), inspired from the [phyloXML](http://www.phyloxml.org/) format, has been proposed as a standard to describe phylogenetic reconciliations. 
+Reconciliation is a complex task and many programs are dedicated to it. Recently the XML format [recPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/), inspired from the [phyloXML](http://www.phyloxml.org/) format, has been proposed as a standard to describe phylogenetic reconciliations. 
 
 Visualisation of phylogenetic reconciliations are
 proposed by various programs and interfaces as NOTUNG (Chen et al.,
-2000), SylvX (Chevenet et al., 2016), Treerecs (Comte et al., 2020), Jane
-(Conow et al., 2010), eMPRess (Santichaivekin et al., 2021) and Capybara
-(Wang et al., 2020). However at the exception of SylvX, they are integrated
-in a specific reconciliation software and cannot visualise reconciliations
-produced by others. None of these software is handling recPhyloXML
-input files and none of them is generic to any kind of reconciliation.
- Eventually there
-is no software able to easily combine 2 nested reconciliations i.e. to
-get in a single representation the gene/symbiont reconciliation and the
-symbiont/host reconciliation.
+2000), SylvX (Chevenet et al., 2016), Treerecs (Comte et al., 2020),
+Jane (Conow et al., 2010), eMPRess (Santichaivekin et al., 2021) and
+Capybara (Wang et al., 2020). However at the exception of SylvX, all
+are integrated in a specific reconciliation software and cannot visualise
+reconciliations produced by others. None of these software is handling
+RecPhyloXML input files, and none of them is generic to any kind of
+reconciliation (for example SylvX does not allow temporary free living
+symbionts, as it is not allowed for genes to live outside a genome)
+nor can handle multiple horizontal transfer (i.e. several genes transfered
+with the same donor and recipient) and the consideration of numerous
+possible scenarios. DoubleRecViz (Kuitche et al., 2021) uses a derived
+version of recPhyloXML, adding a transcript level to gene and species
+format but without support for horizontal transfers.
+
+Eventually there is no
+software able to combine two nested reconciliations i.e. to get in a single
+representation the gene/symbiont reconciliation and the symbiont/host
+reconciliation.
 
 
 Here we present _Thirdkind_ a very simple command-line software allowing the user to easily generate graphical output (svg) from one or several recphyloXML files with a large choice of options (as for example orientation, police size, branch length, multiple gene trees, multiples species trees, multiple files, redundant transfers handling,  etc.) and to handle the display of 2 nested reconciliations.
