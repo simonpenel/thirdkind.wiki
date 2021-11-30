@@ -38,6 +38,7 @@ To install _Thirdkind_, you need to install cargo. For Linux and MacOS sytems ty
 >curl https://sh.rustup.rs -sSf | sh
 
 For Windows see:  https://doc.rust-lang.org/cargo/getting-started/installation.html
+
 Once Cargo is installed just open a new terminal and type:
 
 >cargo install thirdkind
