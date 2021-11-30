@@ -170,6 +170,7 @@ _Mapped 2:_
 ![Mapped 2](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/multi_symbiotes/mapped2_multi_symbiotes.png)
 
 _Mapped 3:_
+
 ![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/multi_symbiotes/mapped3_multi_symbiotes.png)
 
 ## Other Options and Default Congiguration
