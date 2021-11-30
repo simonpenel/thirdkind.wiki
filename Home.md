@@ -58,6 +58,10 @@ Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle sev
 *     One file describing a set of recPhyloXML files
 *     Two “nested” recPhyloXML files 
 
+## Contact
+
+https://lbbe.univ-lyon1.fr/fr/annuaire-des-membres/penel-simon
+
 ## Examples
 All the examples given in the following chapters are available here : [wiki examples](https://github.com/simonpenel/thirdkind/tree/master/example_wiki), 
 [recphyloxml examples](https://github.com/simonpenel/thirdkind/tree/master/recphylo_examples), [paramecium generax examples](https://github.com/simonpenel/thirdkind/tree/master/paramecium_data), [phyloxml examples](https://github.com/simonpenel/thirdkind/tree/master/xml_examples) and [newick examples](https://github.com/simonpenel/thirdkind/tree/master/newick_examples) or in the thirdkind directory if you have cloned/downloaded the repository (https://github.com/simonpenel/thirdkind).
