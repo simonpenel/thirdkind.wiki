@@ -128,7 +128,7 @@ _Free living organisms:_
 
 When there are several symbiont histories the -e option will superpose the free-living parts  and the option -E will separate them.  
 
-## nested recPhyloXML files (options -g and -u ) 
+## nested recPhyloXML files (options -g and -f ) 
 It is possible to combine 2 reconciliations as for example a gene/species  reconciliation and a symbiont/host reconcilitaion, in which the symbiont of the second reconciliation is the species of the first one. This is done with the option -g which indicate the gene/species file,  -f  indicating the symbiont/host file. The software will generate several svg files: one “recphyloxml svg style” for each of the two input, a “phyloml svg style” of the reconciled symbiont tree (from -f file), a    “phyloml svg style” of each reconciled gene trees (from -g file), a simple tree of the host, and 3 “mapped” svg files describing the gene/symbiont/host reconciliation. 
 
 The first “mapped” svg file is a modified version of the recphyloxml style svg of the gene/symbiont reconiciliation: the  'upper' tree of the symbiont presents features describing its reconciliation with the host: a big square  for a duplication node, an additional branch colored in black for a loss and the the  segments between the start and end of a transfer are colored in green.
