@@ -120,9 +120,17 @@ It is possible to combine 2 reconciliations as for example a gene/species  recon
 
 The first “mapped” svg file is modified version of the recphyloxml style svg of the gene/symbiote reconiciliation: the  'upper' tree of the symbiote presents features describing its reconciliation with the host: a big square  for a duplication node, an additional branch colored in black for a loss and the the  segments between the start and end of a transfer are colored in green.
 
-The second “mapped” svg file is a modified version of the recphyloxml style svg of the symbiote/host  reconciliation in which gene transfers are mapped to the host nodes and displayed in red. For example if there is a gene transfer between the symbiote “a” present in host “H1” and the symbiote “b”  present in host “H2” you will get a red bezier path between node “H1” and “H2” in the 'upper' host tree.
+The second “mapped” svg file is a modified version of the recphyloxml style svg of the symbiote/host  reconciliation in which gene transfers are mapped to the host nodes and displayed in red:
+For example if there is a gene transfer between the symbiote “C” present in host “3” and the symbiote “E”  present in host “4” you will get a red bezier path between node “3” and “4” in the 'upper' host tree.
 
-The third “mapped” is a mapping of the genes trees over the host tree through the symbiote. If a gene node Ga is associated to symbiote S1, and symbiote S1 is associated to host H2, the gene node Ga will be associated to host H2 in the svg. When a gene is transfered between hosts via a symbiote transfer, the transfer start with a yellow diamond and the stippling is different. If there is a gene transfer  across symbiote which is not affected by a transfer of the symbiote across hosts, the transfer is displayed as a classic gene transfer.
+The third “mapped” is a mapping of the genes trees over the host tree through the symbiote: 
+For example if genes “B1” and “B2” are associated to the symbiont “B”, and the symbiont
+B is associated to host “4”, the genes B1, B2 are associated to host “4”
+in the svg. If a gene is transferred between hosts via a symbiont transfer,
+the transfer start with a yellow diamond and the stippling is different. A
+gene transfer across symbionts which is not affected by a transfer of the
+symbiont across hosts is displayed as a classic gene transfer.
+
 
 
 Simple example : ![Fiugure3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/thirdlevel/figure3_suppl.png)
