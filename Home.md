@@ -86,6 +86,11 @@ RecPhyloXML is a xml format inspired from phyloXML dedicated to reconciled phylo
 _recphyloxml svg style:_
 ![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/211ddfad7ed4be769e5ebbb6ccbf7011c8b46657/example_wiki/ex_wiki_2.svg)
 
+## landscape view
+
+`thirdkind -f example_wiki/recgs_dtl.recphyloxml  -b  -L`
+![Figure 3bis](https://raw.githubusercontent.com/simonpenel/thirdkind/4fdc4247593c9f398ec906fb5a0157ab1b8c689f/example_wiki/recgs_dtl.svg)
+
 
 ## multiple 'upper' (spTree) trees  
 
