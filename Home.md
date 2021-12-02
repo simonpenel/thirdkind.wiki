@@ -173,8 +173,8 @@ _Mapped 3:_
 
 ![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/multi_symbiotes/mapped3_multi_symbiotes.png)
 
-## Other Options and Default Congiguration
-The software has many  options described in the help message. Among them, in addituon of the previously described options, the following are the most useful:
+## Other Options and Default Configuration
+The software has many  options described in the help message. Among them, in addition of the previously described options, the following are the most useful:
 
 * -c configfile: use a configuration file
 * -d fontsize: set font size for gene trees
