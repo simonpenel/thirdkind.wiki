@@ -86,8 +86,16 @@ RecPhyloXML is a xml format inspired from phyloXML dedicated to reconciled phylo
 _recphyloxml svg style:_
 ![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/211ddfad7ed4be769e5ebbb6ccbf7011c8b46657/example_wiki/ex_wiki_2.svg)
 
+
+## multiple 'upper' (spTree) trees  
+
+`thirdkind -f  recphylo_examples/ex7comp.recphyloxml  -b`
+
+
+![Figure 2bis](https://raw.githubusercontent.com/simonpenel/thirdkind/79344589aa8b91a909386d22c95a01bc8c795396/output_examples/thirdkind_multspec.svg)
+
 ## multiple recPhyloXML files  (option -m)
-It is possible to enter a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. _Thirdkind_ is able to handle  more than 10,000 gene families
+It is possible to use a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. _Thirdkind_ is able to handle  more than 10,000 gene families
 
 ## dealing with redundant transfers  (options -t , -T and -J)
 In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  all the transfers according to their abundance, i.e. the number of times the transfer is present in the gene histories: only the transfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer.
