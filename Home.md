@@ -34,7 +34,7 @@ reconciliation.
 Here we present _Thirdkind_ a very simple command-line software allowing the user to easily generate graphical output (svg) from one or several recphyloXML files with a large choice of options (as for example orientation, police size, branch length, multiple gene trees, multiples species trees, multiple files, redundant transfers handling,  etc.) and to handle the display of 2 nested reconciliations.
 
 # Methods
-Were are using recphyloXML a format which has been recently proposed to describe reconciliation between a gene (or a symbiote or a domain)  and a species (or a host or a sequence). _Thirdkind_ is written in Rust and is thus very easy to install.  _Thirdkind_ use a Rust API we developed to handle phylogenetic trees. This API may be used to write Rust codes dedicated to read  newick, phyloXML and recPhyloXML files, to build, modify and to display  phylogenetic trees.
+Were are using recphyloXML a format which has been recently proposed to describe reconciliation between a gene (or a symbiont or a domain)  and a species (or a host or a sequence). _Thirdkind_ is written in Rust and is thus very easy to install.  _Thirdkind_ use a Rust API we developed to handle phylogenetic trees. This API may be used to write Rust codes dedicated to read  newick, phyloXML and recPhyloXML files, to build, modify and to display  phylogenetic trees.
 
 # Results
 The software _Thirdkind_ is available here https://crates.io/crates/thirdkind.
@@ -105,25 +105,25 @@ _Transfer redundancy in 1000 gene histories, display only transfers with an abun
 
 
 
-##  dealing with ‘free living’ symbiotes  (options -e or -E )
-When reconciliating a symbiote with its  host, it may happened that a part of the symbiote tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiote of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. _Thirdkind_ will draw the free living part of the symbiote 'lower' tree outside the  host 'upper' tree.
+##  dealing with ‘free living’ symbionts  (options -e or -E )
+When reconciliating a symbiont with its  host, it may happened that a part of the symbiont tree is not mapped with the host tree. For example if in the history of an organism, some taxon may be free living species and some taxon ma have evolved to be a symbiont of a host. In this case,  free living organism should have a “Location” tag indicating “FREE LIVING” instead the name of a host. _Thirdkind_ will draw the free living part of the symbiont 'lower' tree outside the  host 'upper' tree.
 
 `thirdkind -f example_wiki/free_living_reconciliated.recphylo -e -b`
 
 _Free living organisms:_
 ![Figure 5](https://raw.githubusercontent.com/simonpenel/thirdkind/d3eda3c419aaa25dae6f2eb205fc3aca5673f4b8/example_wiki/ex_wiki_4.svg)
 
-When there are several symbiote histories the -e option will superpose the free-living parts  and the option -E will separate them.  
+When there are several symbiont histories the -e option will superpose the free-living parts  and the option -E will separate them.  
 
 ## nested recPhyloXML files (options -g and -u ) 
-It is possible to combine 2 reconciliations as for example a gene/species  reconciliation and a symbiote/host reconcilitaion, in which the symbiote of the second reconciliation is the species of the first one. This is done with the option -g which indicate the gene/species file,  -f  indicating the symbiote/host file. The software will generate several svg files: one “recphyloxml svg style” for each of the two input, a “phyloml svg style” of the reconciled symbiote tree (from -f file), a    “phyloml svg style” of each reconciled gene trees (from -g file), a simple tree of the host, and 3 “mapped” svg files describing the gene/symbiote/host reconciliation. 
+It is possible to combine 2 reconciliations as for example a gene/species  reconciliation and a symbiont/host reconcilitaion, in which the symbiont of the second reconciliation is the species of the first one. This is done with the option -g which indicate the gene/species file,  -f  indicating the symbiont/host file. The software will generate several svg files: one “recphyloxml svg style” for each of the two input, a “phyloml svg style” of the reconciled symbiont tree (from -f file), a    “phyloml svg style” of each reconciled gene trees (from -g file), a simple tree of the host, and 3 “mapped” svg files describing the gene/symbiont/host reconciliation. 
 
-The first “mapped” svg file is a modified version of the recphyloxml style svg of the gene/symbiote reconiciliation: the  'upper' tree of the symbiote presents features describing its reconciliation with the host: a big square  for a duplication node, an additional branch colored in black for a loss and the the  segments between the start and end of a transfer are colored in green.
+The first “mapped” svg file is a modified version of the recphyloxml style svg of the gene/symbiont reconiciliation: the  'upper' tree of the symbiont presents features describing its reconciliation with the host: a big square  for a duplication node, an additional branch colored in black for a loss and the the  segments between the start and end of a transfer are colored in green.
 
-The second “mapped” svg file is a modified version of the recphyloxml style svg of the symbiote/host  reconciliation in which gene transfers are mapped to the host nodes and displayed in red:
-For example if there is a gene transfer between the symbiote “C” present in host “3” and the symbiote “E”  present in host “4” you will get a red bezier path between node “3” and “4” in the 'upper' host tree.
+The second “mapped” svg file is a modified version of the recphyloxml style svg of the symbiont/host  reconciliation in which gene transfers are mapped to the host nodes and displayed in red:
+For example if there is a gene transfer between the symbiont “C” present in host “3” and the symbiont “E”  present in host “4” you will get a red bezier path between node “3” and “4” in the 'upper' host tree.
 
-The third “mapped” is a mapping of the genes trees over the host tree through the symbiote: 
+The third “mapped” is a mapping of the gene trees over the host tree through the symbiont: 
 For example if genes “B1” and “B2” are associated to the symbiont “B”, and the symbiont
 B is associated to host “4”, the genes B1, B2 are associated to host “4”
 in the svg. If a gene is transferred between hosts via a symbiont transfer,
@@ -144,15 +144,15 @@ Simple example : ![Fiugure3](https://raw.githubusercontent.com/simonpenel/thirdk
 
 (Origin of data : https://doi.org/10.1038/s41396-019-0533-6)
 
-_Gene-Symbiote Reconciliation:_
-![Gene-Symbiote Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_gene_symbiote.svg)
+_Gene-Symbiont Reconciliation:_
+![Gene-Symbiont Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_gene_symbiote.svg)
 
-_Symbiote-Host Reconciliation:_
-![Symbiote-Host Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_host.svg)
+_Symbiont-Host Reconciliation:_
+![Symbiont-Host Reconciliation](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_host.svg)
 
-_Reconcilied Symbiote in phyloxml svg style:_
+_Reconcilied Symbiont in phyloxml svg style:_
 
-![Reconcilied Symbiote simple view](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_simple.svg)
+![Reconcilied Symbiont simple view](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_simple.svg)
 
 _Mapped 1:_
 ![Mapped 1](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_1.svg)
@@ -164,7 +164,7 @@ _Mapped 3:_
 ![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_3.svg)
 
 
-**Another real example: multiple symbiotes**
+**Another real example: multiple symbionts**
 
 `thirdkind -f example_wiki/multi_symbiotes/rechp_dtl.recphyloxml  -g example_wiki/multi_symbiotes/recgs_mult_host_dtl.recphyloxml  -b`
 
