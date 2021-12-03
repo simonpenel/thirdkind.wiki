@@ -60,7 +60,7 @@ To check that _Thirdkind_ is installed type:
 
 Alternatively you may install  _Thirdkind_ from the sources with the command *cargo build*
 
-# Input files and output svg files  
+# Input files
 Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle several types of file and format: 
 
 *     One newick file.
