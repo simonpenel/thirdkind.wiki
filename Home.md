@@ -73,7 +73,7 @@ Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle sev
 
 https://lbbe.univ-lyon1.fr/fr/annuaire-des-membres/penel-simon
 
-# Examples
+# Examples of use
 All the examples given in the following chapters are available here : [wiki examples](https://github.com/simonpenel/thirdkind/tree/master/example_wiki), 
 [recphyloxml examples](https://github.com/simonpenel/thirdkind/tree/master/recphylo_examples), [paramecium generax examples](https://github.com/simonpenel/thirdkind/tree/master/paramecium_data), [phyloxml examples](https://github.com/simonpenel/thirdkind/tree/master/xml_examples) and [newick examples](https://github.com/simonpenel/thirdkind/tree/master/newick_examples) or in the thirdkind directory if you have cloned/downloaded the repository (https://github.com/simonpenel/thirdkind).
 
@@ -197,7 +197,7 @@ _Mapped 3:_
 
 ![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/multi_symbiotes/mapped3_multi_symbiotes.png)
 
-## Other Options and Default Configuration
+# Other Options and Default Configuration
 The software has many  options described in the help message. Among them, in addition of the previously described options, the following are the most useful:
 
 * -c configfile: use a configuration file
@@ -218,7 +218,7 @@ It is possible to configure some default features with a configuration file.
 
 Contents of the default configuration file: [config_default.txt](https://github.com/simonpenel/thirdkind/blob/master/config_default.txt)
 
-## Converting files into recPhyloXML format
+# Converting files into recPhyloXML format
 
 The XML format “recPhyloXML” has been proposed as a
 standard to describe phylogenetic reconciliations and is now produced directly or via translation scripts by a majority of reconciliation software. Translation scripts are available here: [https://github.com/WandrilleD/recPhyloXML](https://github.com/WandrilleD/recPhyloXML)
