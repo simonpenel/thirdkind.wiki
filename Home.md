@@ -60,6 +60,47 @@ To check that _Thirdkind_ is installed type:
 
 Alternatively you may install  _Thirdkind_ from the sources with the command *cargo build*
 
+# Options
+Usage:
+
+    thirdkind -f input file [-a][-b][-c config file][-d fontsize][-D fontsize][-e][-F format][-g input file][-G #][-h][-H height][-i][-I][-J][-l factor][-L][-m][-o output file][-O][-p][-P][-r ratio][-s][-S][-t threshold][-T #][-u threshold][-U #][-v][-W width]
+
+    -a : output the redundant transfers analysis
+    -b : open svg in browser
+    -c configfile : use a configuration file
+    -d fontsize : set font size for gene trees
+    -D fontsize : set font size for species trees
+    -e : the node associated to FREE_LIVING are drawned in an external tree (free_living option) and superposed in case of multiple genes
+    -E : the node associated to FREE_LIVING are drawned in an external tree (free_living option) and shifted in case of multiple genes
+    -F phylo/recphylo : force format phyloXML/recPhyloXML
+    -g 2nd level input file (for example a gene-symbiote file with -f defining a symbiote-host file)
+    -G <n> : display the gene #n in phyloxml style (no species tree)
+    -h : help
+    -H height : multiply the tree height by factor 'height'
+    -i : display internal gene nodes
+    -I : display internal species nodes
+    -J : with option -t, display the abundance of redudant transfers
+    -l factor : use branch length, multiplied by the given factor in case of newick/phyloxml,
+                and by an optimised factor in case of recphyloxml
+    -L : display as landscape
+    -m : the input file (-f) is a list of recphyloxml files
+    -o outputfile : set name of output file
+    -O : switching nodes in order to minimise transfer crossings (under development) 
+    -p : build a phylogram
+    -P : species 'upper' tree uniformisation
+    -r ratio : set the ratio between width of species and gene tree
+               Default 1.0, you usualy do not need to change it
+    -s : drawing species tree only
+    -S : display node support
+    -t <t> : redudant transfers are displayed as one, with opacity according to abundance and only if abundance is higher tan t
+             Only one gene is displayed
+    -T <n> : with option -t, select the gene to display
+    -u <t> : with -g, same as -t, but apply to the '-f' input file, and -t will apply to the '-g' file
+    -U <n> : same as -T with -t, but for -u
+    -v : verbose
+    -W width : multiply the tree width by factor 'width'
+
+
 # Input files
 Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle several types of file and format: 
 
