@@ -149,11 +149,14 @@ Use real length branch with a factor given by -l
  
 `thirdkind -f xml_examples/apaf.xml -b -F phyloxml -l 5 -W 0.5`
 
+_Branch length in the svg are the real branch lengths of the phyloxml tree multplied by 5:_
 ![Figure 2ter](https://raw.githubusercontent.com/simonpenel/thirdkind/ab5eb8cd50de8e2f7f748dbdfb92693de72405a9/output_examples/thirdkind_real_length_xml.svg)
 
 Note: when using real length option with recPhyloXML, the scaling of 'upper' tree branches is automatic:
 
 `thirdkind -f  recphylo_examples/hote_parasite_page4_BL.recphylo  -b -l 1`
+
+_Branch lengths of the pipe tree in the svg are the real branch lengths of the 'upper' tree in recphyloxml multiplied by an optimised factor (whatever the value of the option )_
 
 ![Figure 2quatro](https://raw.githubusercontent.com/simonpenel/thirdkind/b084872f02a758702e0f90543c715862729166a5/output_examples/thirdkind_real_length.svg)
 
