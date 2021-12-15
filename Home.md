@@ -143,6 +143,17 @@ _recphyloxml svg style:_
 
 ![Figure 2bis](https://raw.githubusercontent.com/simonpenel/thirdkind/79344589aa8b91a909386d22c95a01bc8c795396/output_examples/thirdkind_multspec.svg)
 
+## real length branchs:
+
+Note: when using real length option with recPhyloXML, the scaling of branches is automatic.
+
+`thirdkind -f  recphylo_examples/hote_parasite_page4_BL.recphylo  -b -l 1`
+
+![Figure 2ter](https://raw.githubusercontent.com/simonpenel/thirdkind/b084872f02a758702e0f90543c715862729166a5/output_examples/thirdkind_real_length.svg)
+
+
+
+
 ## multiple recPhyloXML files  (option -m)
 It is possible to use a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. _Thirdkind_ is able to handle  more than 10,000 gene families
 
