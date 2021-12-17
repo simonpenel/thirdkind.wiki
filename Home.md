@@ -58,7 +58,7 @@ To check that _Thirdkind_ is installed type:
 
 >thirdkind
 
-Alternatively you may install  _Thirdkind_ from the sources with the command *cargo build*
+Alternatively you may install  _Thirdkind_ from the sources available [here](https://github.com/simonpenel/thirdkind) with the command *cargo build*
 
 # Options
 Usage:
