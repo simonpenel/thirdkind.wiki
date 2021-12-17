@@ -37,11 +37,11 @@ Here we present _Thirdkind_ a very simple command-line software allowing the use
 Were are using recphyloXML a format which has been recently proposed to describe reconciliation between a gene (or a symbiont or a domain)  and a species (or a host or a sequence). _Thirdkind_ is written in Rust and is thus very easy to install.  _Thirdkind_ use a Rust API we developed to handle phylogenetic trees: [light_phylogeny](https://github.com/simonpenel/light_phylogeny). This API may be used to write Rust codes dedicated to read  newick, phyloXML and recPhyloXML files, to build, modify and to display  phylogenetic trees.
 
 # Results
-The software _Thirdkind_ is available here:
+The software _Thirdkind_ is available at the Rust community’s crate registry: https://crates.io/crates/thirdkind
 
 [![thirdkind at crates.io](https://img.shields.io/crates/v/thirdkind.svg)](https://crates.io/crates/thirdkind)
 
-Code sources and input file examples are available here: https://github.com/simonpenel/thirdkind.
+Code sources and input file examples are available here: https://github.com/simonpenel/thirdkind
 
 # Installation 
 To install _Thirdkind_, you need to install cargo. For Linux and MacOS sytems type:
@@ -58,7 +58,7 @@ To check that _Thirdkind_ is installed type:
 
 >thirdkind
 
-Alternatively you may install  _Thirdkind_ from the sources available [here](https://github.com/simonpenel/thirdkind) with the command *cargo build*
+Alternatively it is possible to install _Thirdkind_ from the sources available [here](https://github.com/simonpenel/thirdkind) with the command *cargo build*
 
 # Options
 Usage:
