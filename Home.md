@@ -208,7 +208,7 @@ symbiont across hosts is displayed as a classic gene transfer.
 
 
 
-Simple example : ![Fiugure3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/thirdlevel/figure3_suppl.png)
+Simple example : ![Figure3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/thirdlevel/Figure1_Thirdkind.png)
 
 
 
