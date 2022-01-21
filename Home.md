@@ -207,8 +207,7 @@ gene transfer across symbionts which is not affected by a transfer of the
 symbiont across hosts is displayed as a classic gene transfer.
 
 
-
-Simple example : ![Figure3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/thirdlevel/Figure1_Thirdkind.png)
+![Figure3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/thirdlevel/Figure1_Thirdkind.png)
 
 
 
