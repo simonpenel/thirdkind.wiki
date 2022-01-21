@@ -141,7 +141,7 @@ _recphyloxml svg style:_
 `thirdkind -f  recphylo_examples/ex7comp.recphyloxml  -b`
 
 
-![Figure 2bis](https://raw.githubusercontent.com/simonpenel/thirdkind/79344589aa8b91a909386d22c95a01bc8c795396/output_examples/thirdkind_multspec.svg)
+![Figure 2bis](https://raw.githubusercontent.com/simonpenel/thirdkind/7dee8f1d743845f882f7b9d05f585dfee8c40943/output_examples/thirdkind_multspec.svg)
 
 ## real length branchs: (option -l)
 
