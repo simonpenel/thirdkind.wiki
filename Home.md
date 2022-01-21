@@ -230,13 +230,13 @@ _Reconcilied Symbiont in phyloxml svg style:_
 ![Reconcilied Symbiont simple view](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_symbiote_simple.svg)
 
 _Mapped 1:_
-![Mapped 1](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_1.svg)
+![Mapped 1](https://raw.githubusercontent.com/simonpenel/thirdkind/e8bede13588dcf781f3526bda05372fd9439a07c/example_wiki/thirdlevel/thirdkind_mapped_1.svg)
 
 _Mapped 2:_
-![Mapped 2](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_2.svg)
+![Mapped 2](https://raw.githubusercontent.com/simonpenel/thirdkind/e8bede13588dcf781f3526bda05372fd9439a07c/example_wiki/thirdlevel/thirdkind_mapped_2.svg)
 
 _Mapped 3:_
-![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/e93f19b4c18e004324db38f8bfdd390559ec169f/example_wiki/thirdlevel/thirdkind_mapped_3.svg)
+![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/e8bede13588dcf781f3526bda05372fd9439a07c/example_wiki/thirdlevel/thirdkind_mapped_3.svg)
 
 
 **Another real example: multiple symbionts**
