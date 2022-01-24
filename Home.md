@@ -206,6 +206,7 @@ the transfer start with a yellow diamond and the stippling is different. A
 gene transfer across symbionts which is not affected by a transfer of the
 symbiont across hosts is displayed as a classic gene transfer.
 
+`thirdkind -f example_wiki/publi/parasite_hote.recphylo  -g example_wiki/publi/gene_parasite.recphylo  -e -b`
 
 ![Figure3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/thirdlevel/Figure1_Thirdkind.png)
 
