@@ -119,8 +119,8 @@ https://lbbe.univ-lyon1.fr/fr/annuaire-des-membres/penel-simon
 
 # Citation
 
-"Thirdkind: displaying phylogenetic encounters beyond 2-
-level reconciliation", Bioinfomartics, on press.
+https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btac062/6525213
+
 
 # Examples of use
 All the examples given in the following chapters are available here : [wiki examples](https://github.com/simonpenel/thirdkind/tree/master/example_wiki), 
