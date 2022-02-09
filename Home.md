@@ -274,8 +274,6 @@ The software has many  options described in the help message. Among them, in add
 * -G <n> : (recphyloXML format only) draw only the gene #n in phyloxml svg style 
 * -i : display internal gene nodes
 * -I : display internal species nodes
-* -l factor : use branch length, multiplied by the given factor in case of newick/phyloxml and by an optimised factor in case of recphyloxml
-* -L : display as landscape
 * -p : build a phylogram
 * -P : (recphyloXML format only) 'upper' species tree uniformisation
 * -s : (recphyloXML format only) drawing only the species tree
