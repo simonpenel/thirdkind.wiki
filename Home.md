@@ -7,7 +7,7 @@ In the remaining of this document, we will adopt gene/species (for
 two levels) and genes/symbiont/host (for three levels) as a vocabulary,
 keeping in mind that all what we present is generic reconciliations
 
-Reconciliation is a complex task and many programs are dedicated to it. Recently the XML format [recPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/)(Duchemin et al. 2018), inspired from the [phyloXML](http://www.phyloxml.org/) format (Han and Zmasek, 2009), has been proposed as a standard to describe phylogenetic reconciliations. 
+Reconciliation is a complex task and many programs are dedicated to it. Recently the XML format [recPhyloXML](http://phylariane.univ-lyon1.fr/recphyloxml/) (Duchemin et al. 2018), inspired from the [phyloXML](http://www.phyloxml.org/) format (Han and Zmasek, 2009), has been proposed as a standard to describe phylogenetic reconciliations. 
 
 Visualisation of phylogenetic reconciliations are
 proposed by various programs and interfaces as NOTUNG (Chen et al.,
