@@ -44,7 +44,7 @@ The software _Thirdkind_ is available at the Rust community’s crate registry: 
 Code sources and input file examples are available here: https://github.com/simonpenel/thirdkind
 
 # Graphical interface
-A web sever dedicated to the _Thirdkind_ graphical interface will be available soon.
+A web sever dedicated to the _Thirdkind_ graphical interface is available here: http://thirdkind.univ-lyon1.fr/
 
 # Installation 
 To install _Thirdkind_, you need to install cargo. For Linux and MacOS sytems type:
