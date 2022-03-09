@@ -184,7 +184,7 @@ You can visualise the specific  effect of non-layered tidy tree compression by c
 
 ![Figure 2cinquoop](https://raw.githubusercontent.com/simonpenel/thirdkind/master/output_examples/compare_tidy.png)
 
-The -x option compress the tree whatever the length of leave names, the -X option takes the length of the leave names in order to avoid thesuperposition of the names.
+The -x option compress the tree whatever the length of leave names, the -X option takes the length of the leave names in order to avoid the superposition of the names.
 
 The [-x/-X] option is available for newick and phyloxml files only, and in conjunction with the -l option.
  
