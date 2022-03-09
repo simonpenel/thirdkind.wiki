@@ -174,14 +174,20 @@ _Branch lengths of the pipe tree in the svg are the real branch lengths of the '
 ## use compressed ("tidy") mode: (option -x/-X)
 The "tidy" mode allows to use a non-layered tidy tree layout, as described here https://onlinelibrary.wiley.com/doi/10.1002/spe.2213 (van der Ploeg, 2014).
 
-The -x/-X option will compress the tree following a non-layered tidy tree layout, and divide by 2 the space between nodes in order to increase the compression:
+The [-x/-X] option will compress the tree following a non-layered tidy tree layout, and divide by 2 the space between nodes in order to increase the compression:
+
 `thirdkind  -f newick_examples/virus.nhx  -l 4 -b  -X`
 
-You can visualise the specific  effect of non-layered tidy tree compression by comparing with the tree obtained without the -x/_X option and a scaling of 0.5
+You can visualise the specific  effect of non-layered tidy tree compression by comparing with the tree obtained without the [-x/-X] option and a scaling of 0.5
 
 `thirdkind  -f newick_examples/virus.nhx  -l 4 -b  -W 0.5`
 
 ![Figure 2cinquoop](https://raw.githubusercontent.com/simonpenel/thirdkind/master/output_examples/compare_tidy.png)
+
+The -x option compress the tree whatever the length of leave names, the -X option takes the length of the leave names in order to avoid thesuperposition of the names.
+
+The [-x/-X] option is available for newick and phyloxml files only, and in conjunction with the -l option.
+ 
 
 
 
