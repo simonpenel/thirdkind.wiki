@@ -64,6 +64,12 @@ To check that _Thirdkind_ is installed type:
 
 Alternatively it is possible to install _Thirdkind_ from the sources available [here](https://github.com/simonpenel/thirdkind) with the command *cargo build*
 
+**Note:**
+Since Rust does not include its own linker yet, you need to have a C compiler like gcc installed to act as the linker. If it is note the case, install essential build needed by Rust:
+
+`sudo apt install build-essential`
+
+
 # Options
 Usage:
 
