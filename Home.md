@@ -54,6 +54,13 @@ To install _Thirdkind_, you need to install cargo. For Linux and MacOS sytems ty
 
 For Windows see:  https://doc.rust-lang.org/cargo/getting-started/installation.html
 
+
+**Note:**
+Since Rust does not include its own linker yet, you need to have a C compiler like gcc installed to act as the linker. If it is note the case, install essential build needed by Rust:
+
+`sudo apt install build-essential`
+
+
 Once Cargo is installed just open a new terminal and type:
 
 >cargo install thirdkind
@@ -64,10 +71,6 @@ To check that _Thirdkind_ is installed type:
 
 Alternatively it is possible to install _Thirdkind_ from the sources available [here](https://github.com/simonpenel/thirdkind) with the command *cargo build*
 
-**Note:**
-Since Rust does not include its own linker yet, you need to have a C compiler like gcc installed to act as the linker. If it is note the case, install essential build needed by Rust:
-
-`sudo apt install build-essential`
 
 
 # Options
