@@ -203,10 +203,10 @@ In a "recphyloxml svg style" context, only the -x option is available.
 
 
 ## multiple recPhyloXML files  (option -m)
-It is possible to use a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. _Thirdkind_ is able to handle  more than 10,000 gene families
+It is possible to use a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. _Thirdkind_ is able to handle  more than 10,000 gene families.
 
 ## dealing with redundant transfers  (options -t , -T and -J)
-In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  all the transfers according to their abundance, i.e. the number of times the transfer is present in the gene histories: only the transfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer.
+In case of multiples gene histories, it may be interesting to focus on the gene transfers, especially on redundant transfers. Typically it is useful to enlighten  frequent transfers. Option -t will draw only 1 gene history and will draw in red  all the transfers according to their abundance, i.e. the number of times the transfer is present in the gene histories: only the transfers with a abundance higher that the threshold given by option -t will be drawn, and the opacity of the transfer reflects its abundance. The option -T allows to choose the gene to display. The option -J will display the abundance of the transfer. This may be useful to deal with [Generax](https://github.com/BenoitMorel/GeneRax/wiki/GeneRax) output for example.
 
 `thirdkind  -f paramecium_data/liste.txt -t 1 -m -b`
 
