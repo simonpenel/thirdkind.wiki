@@ -321,3 +321,9 @@ Contents of the default configuration file: [config_default.txt](https://github.
 The XML format “recPhyloXML” has been proposed as a
 standard to describe phylogenetic reconciliations and is now produced directly or via translation scripts by a majority of reconciliation software. Translation scripts are available here: [https://github.com/WandrilleD/recPhyloXML](https://github.com/WandrilleD/recPhyloXML)
 
+
+# Execution time
+
+_Thirdkind_ was able to process 5,000 reconciled trees of 50 nodes in 2 seconds and to process a tree
+of 7,000 nodes in 1 second. 
+
