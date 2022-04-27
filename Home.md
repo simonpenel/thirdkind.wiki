@@ -56,7 +56,7 @@ For Windows see:  https://doc.rust-lang.org/cargo/getting-started/installation.h
 
 
 **Note:**
-Since Rust does not include its own linker yet, building thirdkind needs to have a C compiler like gcc installed to act as the linker . If it is note the case, install essential build needed by Rust:
+Since Rust does not include its own linker yet, building _thirdkind_ needs to have a C compiler like gcc installed to act as the linker . If it is note the case, install essential build needed by Rust:
 
 `sudo apt install build-essential`
 
