@@ -127,6 +127,9 @@ Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle sev
 *     One file describing a set of recPhyloXML files
 *     Two “nested” recPhyloXML files 
 
+# Output files
+Output are svg files which can be visualised with any web browser. You may need to define the default program associated to these files, which can usually be done with  a right clik on the file.
+
 # Contact
 
 https://lbbe.univ-lyon1.fr/fr/annuaire-des-membres/penel-simon
