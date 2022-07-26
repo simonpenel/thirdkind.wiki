@@ -47,10 +47,12 @@ Code sources and input file examples are available here: https://github.com/simo
 A web sever dedicated to _Thirdkind_ is available here: http://thirdkind.univ-lyon1.fr/
 It focuses on recPhyloXML files and reconciliations.
 
+> Note : The server is currently unavailable due to power failure, it will be available at the beginning of August. 
+
 # Installation 
 To install _Thirdkind_, you need to install cargo. For Linux and MacOS sytems type:
 
->curl https://sh.rustup.rs -sSf | sh
+`curl https://sh.rustup.rs -sSf | sh`
 
 For Windows see:  https://doc.rust-lang.org/cargo/getting-started/installation.html
 
@@ -61,13 +63,13 @@ Since Rust does not include its own linker yet, building _thirdkind_ needs to ha
 `sudo apt install build-essential`
 
 
-Once Cargo is installed just open a new terminal and type:
+Once Cargo is installed, just open a new terminal and then type:
 
->cargo install thirdkind
+`cargo install thirdkind`
 
 To check that _Thirdkind_ is installed type:
 
->thirdkind
+`thirdkind`
 
 Alternatively it is possible to install _Thirdkind_ from the sources available [here](https://github.com/simonpenel/thirdkind) with the command *cargo build*
 
