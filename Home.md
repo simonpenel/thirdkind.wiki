@@ -78,8 +78,7 @@ Alternatively it is possible to install _Thirdkind_ from the sources available [
 # Options
 Usage:
 
-    thirdkind -f input file [-a][-b][-B][-c config file][-d fontsize][-D fontsize][-e][-F format][-g input file][-G #][-h][-H height][-i][-I][-J][-l factor][-L][-m][-o output file][-O][-p][-r ratio][-s][-S][-t threshold][-T #][-u threshold][-U #][-v][-W width]
-
+    thirdkind -f input file [-a][-b][-B][-c config file][-d fontsize][-D fontsize][-e][-E][-F format][-g input file][-G #][-h][-H height][-i][-I][-J][-k symbol size][-l factor][-L][-m][-o output file][-O][-p][-r ratio][-s][-S][-t threshold][-T #][-u threshold][-U #][-v][-W width][-x][-X][-z thickness][-Z thickness]
     -a : output the redundant transfers analysis
     -b : open svg in browser
     -B : with option -l, display branch length
@@ -96,10 +95,11 @@ Usage:
     -i : display internal gene nodes
     -I : display internal species nodes
     -J : with option -t, display the abundance of redudant transfers
+    -k size: size of the circles, crosses, squares, etc.
     -l factor : use branch length, multiplied by the given factor
     -L : display as landscape
     -m : the input file (-f) is a list of recphyloxml files
-    -o outputfile : set name of output file
+    -o outputfile/prefix : set the name of the output file/set the prefix of the output files
     -O : switching nodes in order to minimise transfer crossings (under development) 
     -p : species 'upper' tree uniformisation
     -r ratio : set the ratio between width of species and gene tree
@@ -115,7 +115,8 @@ Usage:
     -W width : multiply the tree width by factor 'width'
     -x : tidy mode (non-layered tidy tree layout)
     -X : tidy mode, avoiding leave names superposition
-
+    -z thickness: thickness of the gene tree
+    -Z thickness: thickness of the species tree
 
 
 # Input files
