@@ -47,7 +47,7 @@ Code sources and input file examples are available here: https://github.com/simo
 A web sever dedicated to _Thirdkind_ is available here: http://thirdkind.univ-lyon1.fr/
 It focuses on recPhyloXML files and reconciliations.
 
-> Note : The server is currently unavailable due to power failure, it will be available at the beginning of August. 
+<!-- > Note : The server is currently unavailable due to power failure, it will be available at the beginning of August. -->
 
 # Installation 
 To install _Thirdkind_, you need to install cargo. For Linux and MacOS sytems type:
