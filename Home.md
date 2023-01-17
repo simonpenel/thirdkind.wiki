@@ -14,7 +14,7 @@ proposed by various programs and interfaces as NOTUNG (Chen et al.,
 2000), SylvX (Chevenet et al., 2016), Treerecs (Comte et al., 2020),
 Jane (Conow et al., 2010), eMPRess (Santichaivekin et al., 2021) and
 Capybara (Wang et al., 2020). However at the exception of SylvX, all
-are integrated in a specific reconciliation software and cannot visualise
+are integrated in a specific reconciliation program and cannot visualise
 reconciliations produced by others. None of these software is handling
 RecPhyloXML input files, and none of them is generic to any kind of
 reconciliation (for example SylvX does not allow temporary free living
@@ -37,7 +37,7 @@ reconciliation.
 Were are using recphyloXML a format which has been recently proposed to describe reconciliation between a gene (or a symbiont or a domain)  and a species (or a host or a sequence). _Thirdkind_ is written in Rust and is thus very easy to install.  _Thirdkind_ use a Rust API we developed to handle phylogenetic trees: [light_phylogeny](https://github.com/simonpenel/light_phylogeny). This API may be used to write Rust codes dedicated to read  newick, phyloXML and recPhyloXML files, to build, modify and to display  phylogenetic trees.
 
 # Results
-The software _Thirdkind_ is available at the Rust community’s crate registry: https://crates.io/crates/thirdkind
+The program _Thirdkind_ is available at the Rust community’s crate registry: https://crates.io/crates/thirdkind
 
 [![thirdkind at crates.io](https://img.shields.io/crates/v/thirdkind.svg)](https://crates.io/crates/thirdkind)
 
