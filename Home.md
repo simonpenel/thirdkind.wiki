@@ -31,7 +31,7 @@ representation the gene/symbiont reconciliation and the symbiont/host
 reconciliation.
 
 
-**Here we present _Thirdkind_ a very simple command-line software allowing the user to easily generate graphical output (svg) from one or several recphyloXML files with a large choice of options (as for example orientation, police size, branch length, multiple gene trees, multiples species trees, multiple files, redundant transfers handling,  etc.) and to handle the display of 2 nested reconciliations.**
+**Here we present _Thirdkind_ a very simple command-line program allowing the user to easily generate graphical output (svg) from one or several recphyloXML files with a large choice of options (as for example orientation, police size, branch length, multiple gene trees, multiples species trees, multiple files, redundant transfers handling,  etc.) and to handle the display of 2 nested reconciliations.**
 
 # Methods
 Were are using recphyloXML a format which has been recently proposed to describe reconciliation between a gene (or a symbiont or a domain)  and a species (or a host or a sequence). _Thirdkind_ is written in Rust and is thus very easy to install.  _Thirdkind_ use a Rust API we developed to handle phylogenetic trees: [light_phylogeny](https://github.com/simonpenel/light_phylogeny). This API may be used to write Rust codes dedicated to read  newick, phyloXML and recPhyloXML files, to build, modify and to display  phylogenetic trees.
