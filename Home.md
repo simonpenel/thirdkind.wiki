@@ -1,7 +1,8 @@
 ![logo](https://raw.githubusercontent.com/simonpenel/thirdkind/master/thirdkind_logo.png)
 
-**Feel free to contact me to report a bug or if you have a suggestion, a question or a request!**
-
+***
+**Feel free to contact me to report a bug or if you have a suggestion, a question or a request**
+***
 # Introduction 
 
 The history of a species is closely related to the history of  its genes. Connecting  the evolution of a genome to  the evolution of its genes is a  way to describe this relationship.  In this  context, reconciliation of  the genes with the species consists into mapping  the nodes of a gene tree and the associated events (speciation, duplication, loss, tranfer) to the nodes of the species tree. Reconciliation  can as well be used to map the history of a parasite with the history of a host, or to map the history of a protein domain with the history of a sequence.  
