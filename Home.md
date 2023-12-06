@@ -1,7 +1,7 @@
 ![logo](https://raw.githubusercontent.com/simonpenel/thirdkind/master/thirdkind_logo.png)
 
 ***
-**Feel free to contact me to report a bug or if you have a suggestion, a question or a request**
+**Feel free to get in touch to report a bug or if you have a suggestion, a question or a request**
 ***
 # Introduction 
 
