@@ -265,10 +265,11 @@ symbiont across hosts is displayed as a classic gene transfer.
 
 ![Figure3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/thirdlevel/Figure1_Thirdkind.png)
 
-
+***
 **UPDATE IN VERSION 3.3.6:**
 Now the colors are different : violet for host upper tree and pink for symbiot phyloxml style.
  
+***
 ![Figure3bis](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/publi/figure1_new.png)
 
 **Real example:**
