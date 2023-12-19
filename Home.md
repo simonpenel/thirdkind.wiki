@@ -79,8 +79,8 @@ Alternatively it is possible to install _Thirdkind_ from the sources available [
 
 
 
-# Options
-Usage:
+# Usage
+
 
     thirdkind -f input file [-a][-A stArt][-b][-B][-c config file][-d fontsize][-D fontsize][-e][-E][-F format][-g input file][-G #][-h][-H height][-i][-I][-J][-k symbol size][-l factor][-L][-m][-M][-N eNd][-o output file][-O][-p][-r ratio][-s][-S][-t threshold][-T #][-u threshold][-U #][-v][-W width]|-x][-X][-z thickness][-Z thickness]
 
@@ -126,6 +126,14 @@ Usage:
     -z thickness: thickness of the gene tree
     -Z thickness: thickness of the species tree
 
+# Police size and colour, symbol size,  tree colour and thickness, etc.
+
+It is possible to specify police and symbol sizes with the -d, -D and -k optional arguments.
+Thickness of trees can be defined with -z and -Z  optional arguments.
+
+Default colors, opacities  and Bezier parameters can be  defined by default in a configuration file (default is config_default.txt).
+Default police sizes are defined in the configuration file too.
+
 
 # Input files
 Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle several types of file and format: 
@@ -146,12 +154,6 @@ https://lbbe.univ-lyon1.fr/fr/annuaire-des-membres/penel-simon
 # Citation
 
 https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btac062/6525213
-
-# Police sizes and colours, symbol size,  tree colors, etc.
-
-It is possible to specify police and symbol sizes with the -d, -D and -k options.
-Default colors and Bezier parameters are defined by default in the config_default.txt.
-Default police sizes are defined in config_default.txt too.
 
 
 # Examples of use
