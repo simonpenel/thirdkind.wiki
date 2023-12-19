@@ -167,6 +167,12 @@ _recphyloxml svg style:_
 ![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/506035ee285fd75154e18c48537e3e833203defe/example_wiki/ex_wiki_2.svg)
 
 
+## police sizes and colousr, symbol size,  tree colors, etc.
+
+It is possible to specify police and symbol sizes with the -d, -D and -k options.
+Default colors and Bezier parameters are defined by default in the config_default.txt.
+Default police sizes are defined in config_default.txt too.
+
 ## landscape view
 
 `thirdkind -f example_wiki/recgs_dtl.recphyloxml  -b  -L`
