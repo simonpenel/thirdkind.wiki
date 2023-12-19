@@ -318,11 +318,11 @@ _Mapped 1:_
 
 _Mapped 2:_
 
-![Mapped 2](https://raw.githubusercontent.com/simonpenel/thirdkind/46cd226af45be4b2040a06947b5bbf8d7cff7761/example_wiki/multi_symbiotes/thirdkind_mapped_2.svg)
+![Mapped 2](https://raw.githubusercontent.com/simonpenel/thirdkind/3fb4070db1d6d5f20846e8c622ce14f26c7bd75f/example_wiki/multi_symbiotes/thirdkind_mapped_2.svg)
 
 _Mapped 3:_
 
-![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/46cd226af45be4b2040a06947b5bbf8d7cff7761/example_wiki/multi_symbiotes/thirdkind_mapped_3.svg)
+![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/3fb4070db1d6d5f20846e8c622ce14f26c7bd75f/example_wiki/multi_symbiotes/thirdkind_mapped_3.svg)
 
 # Other Options and Default Configuration
 The software has many  options described in the help message. Among them, in addition of the previously described options, the following are the most useful:
