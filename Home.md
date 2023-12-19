@@ -147,7 +147,7 @@ https://lbbe.univ-lyon1.fr/fr/annuaire-des-membres/penel-simon
 
 https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btac062/6525213
 
-## Police sizes and colours, symbol size,  tree colors, etc.
+# Police sizes and colours, symbol size,  tree colors, etc.
 
 It is possible to specify police and symbol sizes with the -d, -D and -k options.
 Default colors and Bezier parameters are defined by default in the config_default.txt.
