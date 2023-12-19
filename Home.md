@@ -304,7 +304,7 @@ _Mapped 2:_
 ![Mapped 2](https://raw.githubusercontent.com/simonpenel/thirdkind/c8f56602ecbafd40fdbf0810d37a885b05e2c34d/example_wiki/thirdlevel/thirdkind_mapped_2.svg)
 
 _Mapped 3:_
-![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/e8bede13588dcf781f3526bda05372fd9439a07c/example_wiki/thirdlevel/thirdkind_mapped_3.svg)
+![Mapped 3](https://raw.githubusercontent.com/simonpenel/thirdkind/c8f56602ecbafd40fdbf0810d37a885b05e2c34d/example_wiki/thirdlevel/thirdkind_mapped_3.svg)
 
 
 **Another real example: multiple symbionts**
