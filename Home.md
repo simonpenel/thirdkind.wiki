@@ -328,6 +328,7 @@ The software has many  options described in the help message. Among them, in add
 * -c configfile: use a configuration file
 * -d fontsize: set font size for gene trees
 * -D fontsize: set font size for species trees
+* -k size: set the size of event symbols (crosses, circles, squares, etc.)
 * -G <n> : (recphyloXML format only) draw only the gene #n in phyloxml svg style 
 * -i : display internal gene nodes
 * -I : display internal species nodes
