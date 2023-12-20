@@ -146,11 +146,13 @@ Default police sizes are defined in the configuration file too.
 # Input files
 Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle several types of file and format: 
 
-*     One newick file.
-*     One phyloXML file.
-*     One recPhyloXML file
-*     One file describing a set of recPhyloXML files
-*     Two “nested” recPhyloXML files 
+
+* One newick file.
+* One phyloXML file.
+* One recPhyloXML file
+* One file describing a set of recPhyloXML files
+* Two “nested” recPhyloXML files 
+
 
 # Output files
 Output are svg files which can be visualised with any web browser. You may need to define the default program associated to these files, which can usually be done with  a right clik on the file.
