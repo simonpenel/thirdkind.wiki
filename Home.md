@@ -77,6 +77,13 @@ To check that _Thirdkind_ is installed type:
 
 Alternatively it is possible to install _Thirdkind_ from the sources available [here](https://github.com/simonpenel/thirdkind) with the command *cargo build*
 
+# Contact
+
+https://lbbe.univ-lyon1.fr/fr/annuaire-des-membres/penel-simon
+
+# Citation
+
+https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btac062/6525213
 
 
 # Usage
@@ -147,14 +154,6 @@ Although _Thirdkind_ is mainly dedicated to recPhyloXML files, it can handle sev
 
 # Output files
 Output are svg files which can be visualised with any web browser. You may need to define the default program associated to these files, which can usually be done with  a right clik on the file.
-
-# Contact
-
-https://lbbe.univ-lyon1.fr/fr/annuaire-des-membres/penel-simon
-
-# Citation
-
-https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformatics/btac062/6525213
 
 
 # Examples of use
