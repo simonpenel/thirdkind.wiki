@@ -263,6 +263,11 @@ _Free living organisms:_
 
 When there are several symbiont histories the -e option will superpose the free-living parts  and the option -E will separate them.  
 
+##  modify the curvature of transfers and branches leading to free living organisms (option -K )
+`thirdkind -f example_wiki/free_living_reconciliated.recphylo -e -K 4 -b`
+![Figure 5bis](https://raw.githubusercontent.com/simonpenel/thirdkind/05d04f2d77515d0b16868bc94dbadaa3fc890cdd/example_wiki/ex_wiki_4_bis.svg)
+
+
 ## nested recPhyloXML files (options -g and -f ) 
 It is possible to combine 2 reconciliations as for example a gene/species  reconciliation and a symbiont/host reconcilitaion, in which the symbiont of the second reconciliation is the species of the first one. This is done with the option -g which indicate the gene/species file,  -f  indicating the symbiont/host file. The software will generate several svg files: one “recphyloxml svg style” for each of the two input, a “phyloml svg style” of the reconciled symbiont tree (from -f file), a    “phyloml svg style” of each reconciled gene trees (from -g file), a simple tree of the host, and 3 “mapped” svg files describing the gene/symbiont/host reconciliation. 
 
