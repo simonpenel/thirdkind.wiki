@@ -130,7 +130,7 @@ Alternatively it is possible to install _Thirdkind_ from the sources available [
 # Police size and colour, symbol size,  tree colour and thickness, etc.
 
 It is possible to specify police and symbol sizes with the -d, -D and -k optional arguments.
-Thickness of trees can be defined with -z and -Z  optional arguments.
+Thickness of trees can be defined with -z and -Z  optional arguments. Curvature of Bezier curve can be defined with -K optional argument.
 
 Default colors, opacities  and Bezier parameters can be  defined by default in a configuration file (default is config_default.txt).
 Default police sizes are defined in the configuration file too.
