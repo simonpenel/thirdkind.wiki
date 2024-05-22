@@ -89,13 +89,15 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
 # Usage
 
 
-    thirdkind -f input file [-a][-A stArt][-b][-B][-c config file][-d fontsize][-D fontsize][-e][-E][-F format][-g input file][-G #][-h][-H height][-i][-I][-J][-k symbol size][-K Bezier parameter][-l factor][-L][-m][-M][-N eNd][-o output file][-O][-p][-r ratio][-s][-S][-t threshold][-T #][-u threshold][-U #][-v][-W width]|-x][-X][-z thickness][-Z thickness]
+    thirdkind -f input file [-a][-A stArt][-b][-B][-c config file][-C user-defined gene colors][-d fontsize][-D fontsize][-e][-E][-F format][-g input file][-G #][-h][-H height][-i][-I][-J][-k symbol size][-K Bezier parameter][-l factor][-L][-m][-M][-n gene list][-N eNd][-o output file][-O][-p][-q nodes to be colored][-r ratio][-s][-S][-t threshold][-T #][-u threshold][-U #][-v][-W width]|-x][-X][-z thickness][-Z thickness]
+
 
     -a : output the redundant transfers analysis
     -A node name : display transfers starting from this node only
     -b : open svg in browser
     -B : with option -l, display branch length
     -c configfile : use a configuration file
+    -C gene colors : user defined colors for genes.  For example: "red,violet,#4A38C4,orange"
     -d fontsize : set font size for gene trees
     -D fontsize : set font size for species trees
     -e : the node associated to FREE_LIVING are drawned in an external tree (free_living option) and superposed in case of multiple genes
@@ -113,11 +115,13 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
     -l factor : use branch length, multiplied by the given factor
     -L : display as landscape
     -m : the input file (-f) is a list of recphyloxml files
-    -M : display duplication node at mid-distance in the branch (in progress)  
+    -M : display duplication node at mid-distance in the branch (in progress)
+    -n gene list : list of gene index to display. For example: 1,2,6,9
     -N node name : display transfers ending to this node only
     -o outputfile/prefix : set the name of the output file/set the prefix of the output files
     -O : switching nodes in order to minimise transfer crossings (under development) 
     -p : species 'upper' tree uniformisation
+    -q nodes to be colored : the descendants of each nodes will be drawn with a different color.  For example: "m3,m25,m36"
     -r ratio : set the ratio between width of species and gene tree
                Default 1.0, you usualy do not need to change it
     -s : drawing species tree only
@@ -133,6 +137,7 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
     -X : tidy mode, avoiding leave names superposition
     -z thickness: thickness of the gene tree
     -Z thickness: thickness of the species tree
+
 
 # Police size and colour, symbol size,  tree colour and thickness, etc.
 
