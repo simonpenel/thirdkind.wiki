@@ -272,7 +272,7 @@ When reconciliating a symbiont with its  host, it may happened that a part of th
 `thirdkind -f example_wiki/free_living_reconciliated.recphylo -e -b`
 
 _Free living organisms:_
-![Figure 5](https://raw.githubusercontent.com/simonpenel/thirdkind/d3eda3c419aaa25dae6f2eb205fc3aca5673f4b8/example_wiki/ex_wiki_4.svg)
+![Figure 5](https://raw.githubusercontent.com/simonpenel/thirdkind/c2eaa8a15e25619799444f2594efcd0aa9e74b39/svg_ouputs/free_living_reconciliated.svg)
 
 When there are several symbiont histories the -e option will superpose the free-living parts  and the option -E will separate them.  
 
