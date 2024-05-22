@@ -256,12 +256,12 @@ In case of multiples gene histories, it may be interesting to focus on the gene 
 `thirdkind  -f paramecium_data/liste.txt -t 1 -m -b`
 
 _Transfer redundancy in 1000 gene histories:_
-![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/f07fc6cf2e502aec0e822943c0d2e77d37e8927b/output_examples/thirdkind_multi_1.svg)
+![Figure 3](https://raw.githubusercontent.com/simonpenel/thirdkind/3a45b5624633ed7be897fb6a53c913787c4f1da3/svg_ouputs/paramecium_transfers_all.svg)
 
 `thirdkind  -f paramecium_data/liste.txt -t 25 -m -b -J`
 
 _Transfer redundancy in 1000 gene histories, display only transfers with an abundance higher than 25:_
-![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/f07fc6cf2e502aec0e822943c0d2e77d37e8927b/output_examples/thirdkind_multi_2.svg)
+![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/3a45b5624633ed7be897fb6a53c913787c4f1da3/svg_ouputs/paramecium_transfers_selected.svg)
 
 
 
