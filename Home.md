@@ -200,7 +200,7 @@ You can choose colors for gene trees and/or select the gene trees to be displaye
 ![Figure 2bis](https://raw.githubusercontent.com/simonpenel/thirdkind/5ed9ff54ae920e7664114430dcc9c73f569450ca/svg_ouputs/recgs_dtl_col1.svg)
 
 
-You can choose colors for parts of gene trees and/or select the gene trees to be displayed: for example select gene 3 with colors #17387A, #8E3B8B and green to higlighh duplication leading to nodes named "5" and "6":
+You can choose colors for parts of gene trees and/or select the gene trees to be displayed and/or choosing colors: for example select gene 3 with colors #17387A, #8E3B8B and green to highlight duplication leading to nodes named "5" and "6":
  
 
 `thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 3 -C "#17387A,#8E3B8B,green" -k8 -q "5,6"`
