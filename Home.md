@@ -192,7 +192,7 @@ _recphyloxml svg style:_
 ## landscape view
 
 `thirdkind -f example_wiki/recgs_dtl.recphyloxml  -b  -L`
-![Figure 3bis](https://raw.githubusercontent.com/simonpenel/thirdkind/4fdc4247593c9f398ec906fb5a0157ab1b8c689f/example_wiki/recgs_dtl.svg)
+![Figure 3bis](https://raw.githubusercontent.com/simonpenel/thirdkind/3efddf088a300b83078c751e2b2d6a7b2d71def0/svg_ouputs/recgs_dtl_landscape.svg)
 
 
 ## multiple 'upper' (spTree) trees  
