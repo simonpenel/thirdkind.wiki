@@ -241,11 +241,11 @@ By convention, duplication nodes of lower tree of are located into the associate
 
 `thirdkind  -f recphylo_examples/example_dupli.recphylo -b -H 3`
 
-![default position](https://github.com/simonpenel/thirdkind/blob/master/recphylo_examples/example_dupli_1.svg)
+![default position](https://raw.githubusercontent.com/simonpenel/thirdkind/e952f5c6800bb8e91c17eafd0137594c327e820a/svg_ouputs/example_dupli_defpos.svg)
 
 `thirdkind  -f recphylo_examples/example_dupli.recphylo -b -H 3 -M`
 
-![middle of branch](https://raw.githubusercontent.com/simonpenel/thirdkind/5994f4289c3ed07335653afc5024ad19a6cd0183/recphylo_examples/example_dupli_2.svg)
+![middle of branch](https://raw.githubusercontent.com/simonpenel/thirdkind/e952f5c6800bb8e91c17eafd0137594c327e820a/svg_ouputs/example_dupli_midpos.svg)
 
 ## multiple recPhyloXML files  (option -m)
 It is possible to use a list of recPhyloXML files instead a single recPhyloXML file. This will give the same results as a single file with  species trees and gene trees of the first file and all the gene trees of the other files. This option is useful to handle large sets  of reconciliations, in combination with -t option. _Thirdkind_ is able to handle  more than 10,000 gene families.
