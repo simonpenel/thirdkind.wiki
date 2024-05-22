@@ -173,13 +173,20 @@ All the examples given in the following chapters are available here : [wiki exam
 Newick is a parenthesed format used for phylogenetic trees. _Thirdkind_ will handle a tree stored in newick format only if the tree is rooted, and NHX tags will not be considered.  When using a Newick file, the  svg output file will display a single tree. PhyloXML is a xml format dedicated to phylogenetic trees allowing to describe evolution events. The svg output file will display a single tree, with a symbol at each node for each evolution event (a circle for a speciation, a square for a duplication, a cross for a  loss, a diamond for  transfer) and the branch between the 2 nodes involved a transfer will  be spotted lines.  This style will be called “phyloxml svg style” throughout this document. 
 
 _phyloxml svg style:_
-![Figure 1](https://raw.githubusercontent.com/simonpenel/thirdkind/211ddfad7ed4be769e5ebbb6ccbf7011c8b46657/example_wiki/ex_wiki_1.svg)
+
+`thirdkind -f xml_examples/FAM036542_gene.xml  -b -F phyloxml -k 15 `
+
+![Figure 1](https://raw.githubusercontent.com/simonpenel/thirdkind/5752b2e058a784e2fa909d09e00a7f1e493dfdd0/svg_ouputs/FAM036542_gene_xml.svg)
 
 ## recPhyloXML files
 RecPhyloXML is a xml format inspired from phyloXML dedicated to reconciled phylogenetic trees. A recPhlyloXML file contains at least one  species tree and one reconciled gene tree mapped to (one of) the species tree(s). In recPhyloXML, a clade (i.e. a  node or leaf in the tree) presents several tags, among which a name, a location, a type of event, etc. Each node of the gene tree(s) should present a “location” tag, the value of which should be the same than the value of  the “name” tag of one of the  clades in the species tree(s). It is possible to have multiple gene trees, and multiples species tree in a single file. The svg consists of one ore several reconciled gene trees mapped inside one or several species tree. In this paper the trees which are mapped (here the gene trees) will be  called 'lower' trees and the trees on which the 'lower' trees are mapped (here the species trees) will be called 'upper' trees. The svg output file will this  display the specie tree(s) as  'upper trees' containing the 'lower' gene trees  with symbols at their nodes.  Duplication nodes  are represented as squares, speciation nodes as circle and losses as crosses. Leaves are red squares. The transfers are bezier  spotted lines ending with an arrow. If there is more than 1  gene trees, the 'lower' trees will have different colors. This style will be called  “recphyloxml svg style” throughout this document. 
 
 _recphyloxml svg style:_
-![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/506035ee285fd75154e18c48537e3e833203defe/example_wiki/ex_wiki_2.svg)
+
+`thirdkind -f recphylo_examples/FAM001051_FAM000799_reconciliated.xml -k 8 -b `
+
+
+![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/e462da8475ef412bc108bf061274c78f47504f3e/svg_ouputs/FAM001051_FAM000799_reconciliated.svg)
 
 
 ## landscape view
