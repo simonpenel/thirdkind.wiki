@@ -215,7 +215,7 @@ _Branch length in the svg are the real branch lengths of the phyloxml tree multp
 
 _Branch lengths of the pipe tree in the svg are the real branch lengths of the 'upper' tree in recphyloxml multiplied by 1_
 
-![Figure 2quatro](https://raw.githubusercontent.com/simonpenel/thirdkind/b084872f02a758702e0f90543c715862729166a5/output_examples/thirdkind_real_length.svg)
+![Figure 2quatro](https://raw.githubusercontent.com/simonpenel/thirdkind/1caf7afedcf73215cae97038e5e94cb4553cb9d3/svg_ouputs/hote_parasite_page4_BL.svg)
 
 ## use compressed ("tidy") mode: (option -x/-X)
 The "tidy" mode allows to use a non-layered tidy tree layout, as described here https://onlinelibrary.wiley.com/doi/10.1002/spe.2213 (van der Ploeg, 2014) and here [ 10.1093/molbev/msac204](https://hal.science/hal-03844239) (Penel and de Vienne, 2022).
