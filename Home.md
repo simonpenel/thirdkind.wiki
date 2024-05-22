@@ -189,6 +189,17 @@ _recphyloxml svg style:_
 ![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/e462da8475ef412bc108bf061274c78f47504f3e/svg_ouputs/FAM001051_FAM000799_reconciliated.svg)
 
 
+## selecting gene trees and choosing colors
+
+You can choose colors for gene trees and/or select the gene trees to be displayed: for example selet genes 2 and 3 with colors #17387A and #8E3B8B
+
+
+
+
+`thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 2,3 -C "#17387A,#8E3B8B" -k8`
+
+
+
 ## landscape view
 
 `thirdkind -f example_wiki/recgs_dtl.recphyloxml  -b  -L`
