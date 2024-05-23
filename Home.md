@@ -89,7 +89,7 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
 # Usage
 
 
-    thirdkind -f input file [-a][-A stArt][-b][-B][-c config file][-C user-defined gene colors][-d fontsize][-D fontsize][-e][-E][-F format][-g input file][-G #][-h][-H height][-i][-I][-J][-k symbol size][-K Bezier parameter][-l factor][-L][-m][-M][-n gene list][-N eNd][-o output file][-O][-p][-q nodes to be colored][-r ratio][-s][-S][-t threshold][-T #][-u threshold][-U #][-v][-W width]|-x][-X][-z thickness][-Z thickness]
+    thirdkind -f input file [-a][-A stArt][-b][-B][-c config file][-C user-defined gene colours][-d fontsize][-D fontsize][-e][-E][-F format][-g input file][-G #][-h][-H height][-i][-I][-J][-k symbol size][-K Bezier parameter][-l factor][-L][-m][-M][-n gene list][-N eNd][-o output file][-O][-p][-q nodes to be coloured][-Q background colour][-r ratio][-s][-S][-t threshold][-T #][-u threshold][-U #][-v][-W width]|-x][-X][-z thickness][-Z thickness]
 
 
     -a : output the redundant transfers analysis
@@ -97,7 +97,7 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
     -b : open svg in browser
     -B : with option -l, display branch length
     -c configfile : use a configuration file
-    -C gene colors : user defined colors for genes.  For example: "red,violet,#4A38C4,orange"
+    -C gene colours : user defined colours for genes.  For example: "red,violet,#4A38C4,orange"
     -d fontsize : set font size for gene trees
     -D fontsize : set font size for species trees
     -e : the node associated to FREE_LIVING are drawned in an external tree (free_living option) and superposed in case of multiple genes
@@ -121,7 +121,8 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
     -o outputfile/prefix : set the name of the output file/set the prefix of the output files
     -O : switching nodes in order to minimise transfer crossings (under development) 
     -p : species 'upper' tree uniformisation
-    -q nodes to be colored : the descendants of each nodes will be drawn with a different color.  For example: "m3,m25,m36"
+    -q nodes to be coloured : the descendants of each nodes will be drawn with a different colour.  For example: "m3,m25,m36"
+    -Q colour: background colour
     -r ratio : set the ratio between width of species and gene tree
                Default 1.0, you usualy do not need to change it
     -s : drawing species tree only
@@ -144,7 +145,7 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
 It is possible to specify police and symbol sizes with the -d, -D and -k optional arguments.
 Thickness of trees can be defined with the -z and -Z  optional arguments. Curvature of Bezier curves can be defined with the -K optional argument.
 
-Default colors, opacities  and Bezier parameters can be  defined by default in a configuration file (default is config_default.txt).
+Default colours, opacities  and Bezier parameters can be  defined by default in a configuration file (default is config_default.txt).
 Default police sizes are defined in the configuration file too.
 
 
@@ -179,7 +180,7 @@ _phyloxml svg style:_
 ![Figure 1](https://raw.githubusercontent.com/simonpenel/thirdkind/5752b2e058a784e2fa909d09e00a7f1e493dfdd0/svg_ouputs/FAM036542_gene_xml.svg)
 
 ## recPhyloXML files
-RecPhyloXML is a xml format inspired from phyloXML dedicated to reconciled phylogenetic trees. A recPhlyloXML file contains at least one  species tree and one reconciled gene tree mapped to (one of) the species tree(s). In recPhyloXML, a clade (i.e. a  node or leaf in the tree) presents several tags, among which a name, a location, a type of event, etc. Each node of the gene tree(s) should present a “location” tag, the value of which should be the same than the value of  the “name” tag of one of the  clades in the species tree(s). It is possible to have multiple gene trees, and multiples species tree in a single file. The svg consists of one ore several reconciled gene trees mapped inside one or several species tree. In this paper the trees which are mapped (here the gene trees) will be  called 'lower' trees and the trees on which the 'lower' trees are mapped (here the species trees) will be called 'upper' trees. The svg output file will this  display the specie tree(s) as  'upper trees' containing the 'lower' gene trees  with symbols at their nodes.  Duplication nodes  are represented as squares, speciation nodes as circle and losses as crosses. Leaves are red squares. The transfers are bezier  spotted lines ending with an arrow. If there is more than 1  gene trees, the 'lower' trees will have different colors. This style will be called  “recphyloxml svg style” throughout this document. 
+RecPhyloXML is a xml format inspired from phyloXML dedicated to reconciled phylogenetic trees. A recPhlyloXML file contains at least one  species tree and one reconciled gene tree mapped to (one of) the species tree(s). In recPhyloXML, a clade (i.e. a  node or leaf in the tree) presents several tags, among which a name, a location, a type of event, etc. Each node of the gene tree(s) should present a “location” tag, the value of which should be the same than the value of  the “name” tag of one of the  clades in the species tree(s). It is possible to have multiple gene trees, and multiples species tree in a single file. The svg consists of one ore several reconciled gene trees mapped inside one or several species tree. In this paper the trees which are mapped (here the gene trees) will be  called 'lower' trees and the trees on which the 'lower' trees are mapped (here the species trees) will be called 'upper' trees. The svg output file will this  display the specie tree(s) as  'upper trees' containing the 'lower' gene trees  with symbols at their nodes.  Duplication nodes  are represented as squares, speciation nodes as circle and losses as crosses. Leaves are red squares. The transfers are bezier  spotted lines ending with an arrow. If there is more than 1  gene trees, the 'lower' trees will have different colours. This style will be called  “recphyloxml svg style” throughout this document. 
 
 _recphyloxml svg style:_
 
@@ -189,9 +190,9 @@ _recphyloxml svg style:_
 ![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/e462da8475ef412bc108bf061274c78f47504f3e/svg_ouputs/FAM001051_FAM000799_reconciliated.svg)
 
 
-## selecting gene trees and choosing colors
+## selecting gene trees and choosing colours
 
-You can choose colors for gene trees and/or select the gene trees to be displayed: for example select genes 2 and 3 with colors #17387A and #8E3B8B
+You can choose colours for gene trees and/or select the gene trees to be displayed: for example select genes 2 and 3 with colours #17387A and #8E3B8B
 
 `thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 2,3 -C "#17387A,#8E3B8B" -k8`
 
@@ -200,7 +201,7 @@ You can choose colors for gene trees and/or select the gene trees to be displaye
 ![Figure 2bis](https://raw.githubusercontent.com/simonpenel/thirdkind/5ed9ff54ae920e7664114430dcc9c73f569450ca/svg_ouputs/recgs_dtl_col1.svg)
 
 
-You can choose colors for parts of gene trees and/or select the gene trees to be displayed and/or choosing colors: for example select gene 3 with colors #17387A, #8E3B8B and green to highlight duplication leading to nodes named "5" and "6":
+You can choose colours for parts of gene trees and/or select the gene trees to be displayed and/or choosing colours: for example select gene 3 with colours #17387A, #8E3B8B and green to highlight duplication leading to nodes named "5" and "6":
  
 
 `thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 3 -C "#17387A,#8E3B8B,green" -k8 -q "5,6"`
@@ -328,7 +329,7 @@ symbiont across hosts is displayed as a classic gene transfer.
 
 ***
 **UPDATE IN VERSION 3.3.6:**
-Now the colors are different : violet for host upper tree and pink for symbiot phyloxml style.
+Now the colours are different : violet for host upper tree and pink for symbiot phyloxml style.
  
 ***
 ![Figure3bis](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/publi/figure1_new.png)
