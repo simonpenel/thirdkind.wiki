@@ -210,7 +210,7 @@ You can choose colours for parts of gene trees and/or select the gene trees to b
 ![Figure 2ter](https://raw.githubusercontent.com/simonpenel/thirdkind/5ed9ff54ae920e7664114430dcc9c73f569450ca/svg_ouputs/recgs_dtl_col2.svg)
 
 
-You can choose background colour 
+You can choose the background colour and the thickness of the species tree
 
 `thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 3 -C "#17387A,#8E3B8B,green" -k12 -q "5,6" -Q "black" -Z 1`
 
