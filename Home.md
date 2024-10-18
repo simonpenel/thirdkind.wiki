@@ -377,6 +377,7 @@ symbiont across hosts is displayed as a classic gene transfer.
 `thirdkind -f example_wiki/publi/parasite_hote.recphylo  -g example_wiki/publi/gene_parasite.recphylo  -e -b`
 
 ![Figure3](https://raw.githubusercontent.com/simonpenel/thirdkind/master/example_wiki/thirdlevel/Figure1_Thirdkind.png)
+![Figure3](https://raw.githubusercontent.com/simonpenel/thirdkind/refs/heads/master/example_wiki/publi/figure_1_2024.png)
 
 ***
 **UPDATE IN VERSION 3.3.6:**
