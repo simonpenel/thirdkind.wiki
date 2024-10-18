@@ -391,7 +391,12 @@ symbiont across hosts is displayed as a classic gene transfer.
 
 `thirdkind -f example_wiki/multi_symbiotes/rechp_dtl.recphyloxml  -g example_wiki/multi_symbiotes/recgs_mult_host_dtl.recphyloxml  -b`
 
+## hybridation
 
+It is possible to describe hybridation in the recphyloxml file
+
+`thirdkind  -f recphylo_examples/hybrid6.recphylo -b`
+![Figure6](https://raw.githubusercontent.com/simonpenel/thirdkind/306045cf1c3e1445f99e4cf8e45b4a5698617ab6/svg_ouputs/hybrid.svg)
 
 
 # Other Options and Default Configuration
