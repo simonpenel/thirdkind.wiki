@@ -395,7 +395,7 @@ symbiont across hosts is displayed as a classic gene transfer.
 
 It is possible to describe hybridation in the recphyloxml file.
 
-An example of hybridation  can be found here : [https://raw.githubusercontent.com/simonpenel/thirdkind/refs/heads/master/recphylo_examples/hybrid6.recphylo](https://raw.githubusercontent.com/simonpenel/thirdkind/refs/heads/master/recphylo_examples/hybrid6.recphylo)
+An example of hybridation  and how to describe it can be found here : [https://raw.githubusercontent.com/simonpenel/thirdkind/refs/heads/master/recphylo_examples/hybrid6.recphylo](https://raw.githubusercontent.com/simonpenel/thirdkind/refs/heads/master/recphylo_examples/hybrid6.recphylo)
 
 `thirdkind  -f recphylo_examples/hybrid6.recphylo -b`
 
