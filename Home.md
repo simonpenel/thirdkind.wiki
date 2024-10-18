@@ -403,6 +403,11 @@ An example of hybridation  and how to describe it can be found here : [https://r
 ![Figure6](https://raw.githubusercontent.com/simonpenel/thirdkind/306045cf1c3e1445f99e4cf8e45b4a5698617ab6/svg_ouputs/hybrid.svg)
 
 
+`thirdkind   -f  recphylo_examples/hybrid.recphylo  -b`
+
+![Figure6bis](https://raw.githubusercontent.com/simonpenel/thirdkind/32e6e7a669d77710f2c527f4734a1df5b7e06925/svg_ouputs/hybrid2.svg)
+
+
 # Other Options and Default Configuration
 The software has many  options described in the help message. Among them, in addition of the previously described options, the following are the most useful:
 
