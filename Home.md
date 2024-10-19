@@ -374,6 +374,9 @@ the transfer start with a yellow diamond and the stippling is different. A
 gene transfer across symbionts which is not affected by a transfer of the
 symbiont across hosts is displayed as a classic gene transfer.
 
+Host is violet, symbiont is pink and genes are blue.
+
+
 `thirdkind -f example_wiki/publi/parasite_hote.recphylo  -g example_wiki/publi/gene_parasite.recphylo  -e -b`
 
 ![Figure3](https://raw.githubusercontent.com/simonpenel/thirdkind/refs/heads/master/example_wiki/publi/figure_1_2024.png)
