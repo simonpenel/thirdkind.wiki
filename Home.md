@@ -280,7 +280,7 @@ You may need to swith species nodes, for example to avoid transfers to cross the
 
 `thirdkind -f example_wiki/recgs_dtl.recphyloxml  -I  -L -w p0_9,p0_10,p0_2,p0_41,p0_44 -b
 `
-![Figure 3ter](https://raw.githubusercontent.com/simonpenel/thirdkind/3c287a2d0b9d2b4f49f3e5917365a2d29ff6ba4f/svg_ouputs/ex_switch.svgg)
+![Figure 3ter](https://raw.githubusercontent.com/simonpenel/thirdkind/3c287a2d0b9d2b4f49f3e5917365a2d29ff6ba4f/svg_ouputs/ex_switch.svg)
 
 ## multiple 'upper' (spTree) trees  
 
