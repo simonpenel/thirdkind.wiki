@@ -262,6 +262,12 @@ You can choose the background colour and the thickness of the species tree
 ![Figure 2quarto](https://raw.githubusercontent.com/simonpenel/thirdkind/0307728686aabd1ad904ef634535036e966e481a/svg_ouputs/recgs_dtl_bck_color.svg)
 
 
+You can choose to fill the species tree
+
+`thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 3 -C "#17387A,#8E3B8B,green" -k12 -q "5,6"   -P `
+
+![Figure 2cinquo](https://raw.githubusercontent.com/simonpenel/thirdkind/c03de41da1831afc2f654ecba4c4b0b470f93503/svg_ouputs/ex_fill.svg)
+
 ## landscape view
 
 `thirdkind -f example_wiki/recgs_dtl.recphyloxml  -b  -L`
