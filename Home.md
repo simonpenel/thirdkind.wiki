@@ -273,6 +273,14 @@ You can choose to fill the species tree
 `thirdkind -f example_wiki/recgs_dtl.recphyloxml  -b  -L`
 ![Figure 3bis](https://raw.githubusercontent.com/simonpenel/thirdkind/3efddf088a300b83078c751e2b2d6a7b2d71def0/svg_ouputs/recgs_dtl_landscape.svg)
 
+## switching species nodes
+
+You may need to swith species nodes, for example to avoid transfers to cross the whole tree:
+
+
+`thirdkind -f example_wiki/recgs_dtl.recphyloxml  -I  -L -w p0_9,p0_10,p0_2,p0_41,p0_44 -b
+`
+![Figure 3ter](https://raw.githubusercontent.com/simonpenel/thirdkind/3c287a2d0b9d2b4f49f3e5917365a2d29ff6ba4f/svg_ouputs/ex_switch.svgg)
 
 ## multiple 'upper' (spTree) trees  
 
