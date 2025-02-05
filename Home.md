@@ -67,6 +67,11 @@ Since Rust does not include its own linker yet, building _thirdkind_ needs to ha
 `sudo apt install build-essential`
 
 
+**Note:**
+If your version of rust is too old, update to the last version with the command
+
+`rustup update`
+
 Once Cargo is installed, just open a new terminal and then type:
 
 `cargo install thirdkind`
