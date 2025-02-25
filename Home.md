@@ -352,7 +352,7 @@ You can add some timelines to the svg
 
 ![Figure timelines](https://raw.githubusercontent.com/simonpenel/thirdkind/0c0762e2c956b3e85ef5a3992085117140ebbc82/svg_ouputs/time_lines.svg)
 
-A timeline file describes a timeline as a list of associations between a node and a colour ot a symbol.
+A timeline file describes a timeline as a list of associations between a node and a colour or a symbol.
 For example:
 
     p0_29=#db76bc
