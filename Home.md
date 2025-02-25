@@ -350,6 +350,42 @@ You can add some timelines to the svg
 
 ![Figure timelines](https://raw.githubusercontent.com/simonpenel/thirdkind/0c0762e2c956b3e85ef5a3992085117140ebbc82/svg_ouputs/time_lines.svg)
 
+A timeline file describes a timeline as a list of associations between a node and a colour ot a symbol.
+For example:
+
+    p0_29=#db76bc
+    p0_2=#1bb7a2
+    p0_10=red
+
+or
+
+    p0_22=#3d716a
+    p0_9=#63c18e
+
+or
+
+    p0_34=%circle:red
+    p0_33=%circle:red
+    p0_28=%circle:green
+
+If the node is internal, its leaves will be colored according to the associated color.
+Symbols can be used for leaves only.
+
+Available symbols:
+
+        %circle
+        %cross
+        %halfcircle
+        %square
+        %triangle
+
+**Tip:**
+
+_Displaying internal nodes may help you to write timeline files:_
+
+`thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -I -n 2,3 -C "#17387A,#8E3B8B" -k8  --timelines recphylo_examples/time_line_1,recphylo_examples/time_line_2,recphylo_examples/time_line_3`
+
+
 ## landscape view
 
 `thirdkind -f example_wiki/recgs_dtl.recphyloxml  -b  -L`
