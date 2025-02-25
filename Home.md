@@ -342,6 +342,14 @@ You can choose to fill the species tree
 
 ![Figure 2cinquo](https://raw.githubusercontent.com/simonpenel/thirdkind/c03de41da1831afc2f654ecba4c4b0b470f93503/svg_ouputs/ex_fill.svg)
 
+## timelines
+
+You can add some timelines to the svg
+
+`thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 2,3 -C "#17387A,#8E3B8B" -k8  --timelines recphylo_examples/time_line_1,recphylo_examples/time_line_2,recphylo_examples/time_line_3`
+
+![Figure timelines](https://raw.githubusercontent.com/simonpenel/thirdkind/0c0762e2c956b3e85ef5a3992085117140ebbc82/svg_ouputs/time_lines.svg)
+
 ## landscape view
 
 `thirdkind -f example_wiki/recgs_dtl.recphyloxml  -b  -L`
