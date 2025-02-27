@@ -441,8 +441,7 @@ For example:
  
 `thirdkind -f recphylo_examples/simple.recphyloxml -P   -C blue -R pictures_file -b`
 
-![Figure picture](https://raw.githubusercontent.com/simonpenel/thirdkind/ea002af9d8cf63ed591c6f5c636240c66f66e6dd/output_examples/thirdkind_collapsed_2.svg)
-
+![Figure picture](https://raw.githubusercontent.com/simonpenel/thirdkind/refs/heads/master/example_pictures_option.png)
 
 ## landscape view
 
