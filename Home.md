@@ -422,6 +422,22 @@ For a phyloXML tree:
 
 ![Figure collapsed2](https://raw.githubusercontent.com/simonpenel/thirdkind/ea002af9d8cf63ed591c6f5c636240c66f66e6dd/output_examples/thirdkind_collapsed_2.svg)
 
+## adding pictures
+
+It is possible to associate a picture to a node:
+
+the picture file should contains a list of NODE_NAME=PICTURE_DESCRIPTION instructions.
+        
+The format of PICTURE_DESCRIPTION is  "picture_path:picture_size:shift_x:shift_y" where shift_x and shift_y describe the picture position relative to the node position.
+
+For example:
+
+        outgroup=Cisco.png:130:0:-400
+        Mus=Mus_musculus_by_George_Shuklin.png:130:60:-150
+        Pan=extract_from_015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.png:85:40:90
+        Homo=Zinaida-Serebryakova-Self-Portrait.jpg:100:50:90
+
+
 
 ## landscape view
 
