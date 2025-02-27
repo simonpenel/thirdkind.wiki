@@ -266,6 +266,11 @@ All examples are in the git repository https://github.com/simonpenel/thirdkind
     thirdkind -f newick_examples/virus.nhx -l 4 -b
     thirdkind -f newick_examples/virus.nhx -l 4 -x -b
     thirdkind -f newick_examples/virus.nhx -l 4 -X -b
+    thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 2,3 -C "#17387A,#8E3B8B" -k8  --timelines
+    recphylo_examples/time_line_1,recphylo_examples/time_line_2,recphylo_examples/time_line_3
+    thirdkind -f recphylo_examples/FAM000297_reconciliated.recphylo -Y species_3,species_9,species_2,species_5,species_14 -b
+    thirdkind -f recphylo_examples/simple.recphyloxml -P   -C blue -R pictures_file -b
+
 
 
 
