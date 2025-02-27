@@ -406,6 +406,8 @@ For a recPhyloXML tree:
 
 ![Figure collapsed1](https://raw.githubusercontent.com/simonpenel/thirdkind/ea002af9d8cf63ed591c6f5c636240c66f66e6dd/output_examples/thirdkind_collapsed_1.svg)
 
+> The current version of thirdkind is not able to draw cleverly transfers occuring in nodes descending  from a collapsed node. 
+
 For a phyloXML tree:
 
 `thirdkind -f xml_examples/FAM000297_species.phyloxml  -Y species_3,species_9,species_2,species_5,species_14 -b`
