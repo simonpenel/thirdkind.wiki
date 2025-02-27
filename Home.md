@@ -437,6 +437,11 @@ For example:
         Pan=extract_from_015_Chimpanzee_at_Kibale_forest_National_Park_Photo_by_Giles_Laurent.png:85:40:90
         Homo=Zinaida-Serebryakova-Self-Portrait.jpg:100:50:90
 
+> Note : the path of inserted images is relative to the svg output directory.
+ 
+`thirdkind -f recphylo_examples/simple.recphyloxml -P   -C blue -R pictures_file -b`
+
+![Figure picture](https://raw.githubusercontent.com/simonpenel/thirdkind/ea002af9d8cf63ed591c6f5c636240c66f66e6dd/output_examples/thirdkind_collapsed_2.svg)
 
 
 ## landscape view
