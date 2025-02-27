@@ -204,6 +204,12 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
           	Tidy mode (non-layered tidy tree layout)
   	-X, --tidy-clean
           	Tidy mode, avoiding leave names superposition
+  	-y, --timelines <TIMELINES>
+          	Timeline files. A timeline file describe the timeline (see below). 
+          	For example: "tl1,tl2,tl3"
+  	-Y, --collapsed-nodes <COLLAPSED_NODES>
+          	List of nodes to be collapsed
+          	For example: "species_13,species_14
   	-z, --gene-thickness <GENE_THICKNESS>
           	Thickness of the gene tree
   	-Z, --species-thickness <SPECIES_THICKNESS>
