@@ -177,6 +177,8 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
   	-r, --ratio <RATIO>
           	Set the ratio between width of species and gene tree. Default is 1.0,
           	you usualy do not need to change it
+  	-R, --pictures <PICTURES>
+          	Picturefile. A  file describing the picture to be associated to a node (see below)
   	-s, --species-only
           	Display species tree only in phyloxml style
   	-S, --node-support
