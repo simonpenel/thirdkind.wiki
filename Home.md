@@ -352,7 +352,8 @@ You can choose to fill the species tree
 
 ## timelines
 
-You can add some timelines to the svg
+You can add some timelines to the svg with the option -y, --timelines <TIMELINES>
+
 
 `thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 2,3 -C "#17387A,#8E3B8B" -k8  --timelines recphylo_examples/time_line_1,recphylo_examples/time_line_2,recphylo_examples/time_line_3`
 
@@ -392,6 +393,24 @@ Available symbols:
 _Displaying internal nodes may help you to write timeline files:_
 
 `thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -I -n 2,3 -C "#17387A,#8E3B8B" -k8  --timelines recphylo_examples/time_line_1,recphylo_examples/time_line_2,recphylo_examples/time_line_3`
+
+## collapsing nodes
+
+It is possible to collapse nodes with the option -Y, --collapsed-nodes <COLLAPSED_NODES>
+
+
+For a recPhyloXML tree:
+
+
+`thirdkind -f recphylo_examples/FAM000297_reconciliated.recphylo -Y species_3,species_9,species_2,species_5,species_14 -b`
+
+![Figure collapsed1](https://raw.githubusercontent.com/simonpenel/thirdkind/ea002af9d8cf63ed591c6f5c636240c66f66e6dd/output_examples/thirdkind_collapsed_1.svg)
+
+For a phyloXML tree:
+
+`thirdkind -f xml_examples/FAM000297_species.phyloxml  -Y species_3,species_9,species_2,species_5,species_14 -b`
+
+![Figure collapsed2](https://raw.githubusercontent.com/simonpenel/thirdkind/ea002af9d8cf63ed591c6f5c636240c66f66e6dd/output_examples/thirdkind_collapsed_2.svg)
 
 
 ## landscape view
