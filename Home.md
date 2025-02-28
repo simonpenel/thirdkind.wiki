@@ -216,8 +216,9 @@ https://academic.oup.com/bioinformatics/advance-article/doi/10.1093/bioinformati
           	Thickness of the gene tree
   	-Z, --species-thickness <SPECIES_THICKNESS>
           	Thickness of the species tree
-        --timelines <TIMELINES> 
-            Timeline files. A timeline file describe the timeline (see below) For example: "tl1,tl2,tl3"
+  	--compression <COMPRESSION>
+          	Species tree compression. High value = low compression (default value : 0.0)
+
   	-h, --help
           	Print help
   	-V, --version
