@@ -357,6 +357,22 @@ You can choose to fill the species tree
 
 ![Figure 2cinquo](https://raw.githubusercontent.com/simonpenel/thirdkind/c03de41da1831afc2f654ecba4c4b0b470f93503/svg_ouputs/ex_fill.svg)
 
+## species compression
+
+It is possible to increase the minimal space between species branches with the option --compression
+
+
+With default compression (0.0) :
+
+`thirdkind -f recphylo_examples/FAM001051_FAM000799_reconciliated.xml -k 8  -b --compression 0.0`
+![Figure somecompression](https://raw.githubusercontent.com/simonpenel/thirdkind/81b0a543e9555d1ca27ba2638b855d24e7eb41a2/output_examples/compression_0.svg)
+
+With less  compression: 
+
+`thirdkind -f recphylo_examples/FAM001051_FAM000799_reconciliated.xml -k 8  -b --compression 1.0`
+
+![Figure lesscompression](https://raw.githubusercontent.com/simonpenel/thirdkind/81b0a543e9555d1ca27ba2638b855d24e7eb41a2/output_examples/compression_1.svg)
+
 ## timelines
 
 You can add some timelines to the svg with the option -y, --timelines <TIMELINES>
