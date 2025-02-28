@@ -372,7 +372,7 @@ With less  compression:
 
 `thirdkind -f recphylo_examples/FAM001051_FAM000799_reconciliated.xml -k 8  -b --compression 1.0`
 
-![Figure lesscompression](https://raw.githubusercontent.com/simonpenel/thirdkind/81b0a543e9555d1ca27ba2638b855d24e7eb41a2/output_examples/compression_1.svg)
+![Figure lesscompression](https://raw.githubusercontent.com/simonpenel/thirdkind/da1c2e896db0fb6e6660bc22e3d4ad2159fa74be/output_examples/compression_1.svg)
 
 ## timelines
 
