@@ -358,6 +358,14 @@ You can choose to fill the species tree
 
 ![Figure 2cinquo](https://raw.githubusercontent.com/simonpenel/thirdkind/c03de41da1831afc2f654ecba4c4b0b470f93503/svg_ouputs/ex_fill.svg)
 
+
+It is possible to change the color of the species tree (and define the default for some parameters  as police sizes)  in the configuration file:
+
+`thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 2,3 -C "#c5f513,#f55d1b
+ " -k8 -P`
+
+![Figure color_species](https://raw.githubusercontent.com/simonpenel/thirdkind/dbd88eac9ca7e19221a1fd2e163d446c41e41d86/output_examples/thirdkind_species_color.svg)
+
 ## species compression
 
 It is possible to increase the minimal space between species branches with the option --compression
