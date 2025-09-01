@@ -551,6 +551,9 @@ _Transfer redundancy in 1000 gene histories, display only transfers with an abun
 ![Figure 4](https://raw.githubusercontent.com/simonpenel/thirdkind/3a45b5624633ed7be897fb6a53c913787c4f1da3/svg_ouputs/paramecium_transfers_selected.svg)
 
 
+It is possible to select transfers according to the starting node  or the ending node with the option --starting-node and --ending-node.
+
+The option --ouput-transfer-analysis alows to print the transfers on the stdout for further analysis.
 
 
 ##  dealing with ‘free living’ symbionts  (options -e or -E )
