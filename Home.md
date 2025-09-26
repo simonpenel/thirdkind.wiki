@@ -332,7 +332,7 @@ Speciations, duplications, losses and transfers:
 `thirdkind  -f recphylo_examples/example_4.recphyloxml -P -b `
 
 
-Speciations, duplications, losses, transfers and bifurcation:
+Speciations, duplication, loss, transfers and bifurcation:
 
 ![Figure 2bis](https://raw.githubusercontent.com/simonpenel/thirdkind/26f4adcfd913fc4f869efa06cdfa9e747de65ad2/output_examples/example_4.svg)
 
