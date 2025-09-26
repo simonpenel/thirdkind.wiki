@@ -325,6 +325,13 @@ _recphyloxml svg style:_
 ![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/e462da8475ef412bc108bf061274c78f47504f3e/svg_ouputs/FAM001051_FAM000799_reconciliated.svg)
 
 
+
+`thirdkind  -f recphylo_examples/example_4.recphyloxml -b `
+
+
+![Figure 2bis]()
+
+
 ## selecting gene trees and choosing colours
 
 You can choose colours for gene trees and/or select the gene trees to be displayed: for example select genes 2 and 3 with colours #17387A and #8E3B8B
