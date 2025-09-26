@@ -319,8 +319,11 @@ RecPhyloXML is a xml format inspired from phyloXML dedicated to reconciled phylo
 
 _recphyloxml svg style:_
 
+
+
 `thirdkind -f recphylo_examples/FAM001051_FAM000799_reconciliated.xml -k 8 -b `
 
+Speciations, duplications, losses and transfers:
 
 ![Figure 2](https://raw.githubusercontent.com/simonpenel/thirdkind/e462da8475ef412bc108bf061274c78f47504f3e/svg_ouputs/FAM001051_FAM000799_reconciliated.svg)
 
@@ -328,6 +331,8 @@ _recphyloxml svg style:_
 
 `thirdkind  -f recphylo_examples/example_4.recphyloxml -P -b `
 
+
+Speciations, duplications, losses, transfers and bifurcation:
 
 ![Figure 2bis](https://raw.githubusercontent.com/simonpenel/thirdkind/26f4adcfd913fc4f869efa06cdfa9e747de65ad2/output_examples/example_4.svg)
 
