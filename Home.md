@@ -326,10 +326,10 @@ _recphyloxml svg style:_
 
 
 
-`thirdkind  -f recphylo_examples/example_4.recphyloxml -b `
+`thirdkind  -f recphylo_examples/example_4.recphyloxml -P -b `
 
 
-![Figure 2bis]()
+![Figure 2bis](https://raw.githubusercontent.com/simonpenel/thirdkind/26f4adcfd913fc4f869efa06cdfa9e747de65ad2/output_examples/example_4.svg)
 
 
 ## selecting gene trees and choosing colours
