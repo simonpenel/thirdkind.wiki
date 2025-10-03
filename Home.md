@@ -373,6 +373,21 @@ You can choose to fill the species tree
 
 It is possible to change the color of the species tree (and define the default for some parameters  as police sizes)  in the configuration file:
 
+`cat config_default.txt `
+
+```
+species_color:orange
+species_opacity:1.0
+single_gene_color:blue
+gene_opacity:0.9
+species_police_color:orange
+species_police_size:28
+gene_police_size:16
+bezier:1
+```
+
+
+
 `thirdkind -f recphylo_examples/recgs_dtl.recphyloxml -b -n 2,3 -C "#c5f513,#f55d1b
  " -k8 -P`
 
